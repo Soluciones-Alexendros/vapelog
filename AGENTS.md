@@ -91,3 +91,26 @@ scripts/          smoke, check-env, brand-check, browser-smoke(+verdict), a11y-p
 - Temas claro y oscuro con clase `.dark` y persistencia `vapelog-theme`.
 - Fuera de alcance salvo ADR: auth de usuarios, multiplayer, PWA Grok,
   conectores de plataforma.
+
+## Learned User Preferences
+
+- Tras mergear a `main`, verificar pipelines verdes y limpiar ramas locales/remotas
+  para dejar solo `main`.
+- No debilitar tests para pasar gates; si falla la instalación de un navegador u
+  otra dependencia de aceptación, marcar `BLOQUEADO`, no `PASS`.
+- UI sobria y técnica (referencia Grok/xAI): sin neón, glow ni adornos que
+  compitan con el contenido; semántica y a11y antes que efectos.
+- El nombre accesible debe coincidir con el texto visible; atajos `<kbd>` fuera
+  del nombre (`aria-hidden` / hermanos) o vía `aria-keyshortcuts`.
+- Preferir automatización por webhooks frente a scripts locales frágiles de
+  polling para seguimiento de preview/CI.
+
+## Learned Workspace Facts
+
+- Ruta canónica del repo: `/home/alexendros/Work/web/vapelog` (GitHub
+  `Soluciones-Alexendros/vapelog`).
+- Node local vía mise (Node 22.x), alineado con el stack del contrato.
+- Gates de aceptación relevantes: `scripts/a11y-pass.mjs`, matriz de navegador y
+  el check `preview-e2e`.
+- Dirección visual vigente tras la migración: estética técnica sobria coherente
+  con las referencias Grok/xAI aprobadas.
