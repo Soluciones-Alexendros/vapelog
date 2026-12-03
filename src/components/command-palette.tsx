@@ -165,17 +165,22 @@ export function CommandPalette() {
 
   return (
     <>
-      <button
-        type="button"
-        onClick={() => {
-          setQ("");
-          setOpen(true);
-        }}
-        aria-label="Buscar (barra / o Ctrl/Cmd+K)"
-        className="inline-flex min-h-11 items-center gap-1.5 rounded-sm px-2 text-sm text-muted-foreground hover:text-foreground focus-visible:text-foreground"
-      >
-        <Search className="size-4" aria-hidden />
-        <span className="hidden md:inline">Buscar</span>
+      <span className="inline-flex items-center gap-1.5">
+        <button
+          type="button"
+          onClick={() => {
+            setQ("");
+            setOpen(true);
+          }}
+          aria-labelledby="command-palette-trigger-label"
+          aria-keyshortcuts="/ Control+K Meta+K"
+          className="inline-flex min-h-11 items-center gap-1.5 rounded-sm px-2 text-sm text-muted-foreground hover:text-foreground focus-visible:text-foreground"
+        >
+          <Search className="size-4" aria-hidden />
+          <span id="command-palette-trigger-label" className="hidden md:inline">
+            Buscar
+          </span>
+        </button>
         <kbd
           aria-hidden
           className="hidden rounded-sm border border-border px-1 text-xs text-muted-foreground md:inline"
@@ -188,7 +193,7 @@ export function CommandPalette() {
         >
           {modChord}
         </kbd>
-      </button>
+      </span>
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogContent
           aria-label="Buscar en Vapelog"
