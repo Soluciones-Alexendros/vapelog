@@ -12,6 +12,8 @@ Este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+## [0.15.2] - 2026-12-03
+
 ### Cambios
 
 - ci: `ci-gate` agrupa los mismos jobs que `release-ready`. `preview-e2e` sigue fuera.
