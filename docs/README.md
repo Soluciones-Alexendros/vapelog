@@ -16,6 +16,8 @@
 - [local-setup.md](guides/local-setup.md)
 - [coding-standards.md](guides/coding-standards.md)
 - [testing.md](guides/testing.md)
+- [datos-producto.md](guides/datos-producto.md) — captura, integración y uso
+- [catalog-ingestion.md](guides/catalog-ingestion.md) — pasadas históricas de volcado
 
 ## Runbooks
 

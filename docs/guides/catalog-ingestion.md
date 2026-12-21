@@ -1,5 +1,13 @@
 # Ingestión de catálogo (dispositivos 4 marcas)
 
+### Propósito de este documento
+
+- **Objetivos:** Conservar el inventario de la pasada 2C de dispositivos.
+- **Estructura:** Semilla previa → volcado → fuera de pasada → plataformas.
+- **Contenido a integrar según contexto:** El contrato vigente de lote está
+  en [datos-producto.md](./datos-producto.md) y ADR-0019. Esta guía no se
+  usa como formato de captura.
+
 Pasada **2C** (2026-09-28): solo modelos **activos** con specs publicadas en ficha oficial. Sin inventar campos: si falta → `null` / «Sin dato publicado» / «No publicada».
 
 Marcas retenidas de dispositivo: Voopoo, Geekvape, Vaporesso, OXVA. Líquidos ajenos se conservan. Coils ajenas (Uwell / Innokin / Lost Mary) retiradas en 1B.

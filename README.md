@@ -55,6 +55,8 @@ pnpm dev
 | `pnpm run aceptacion:capturas` | PNGs de la matriz de aceptación visual v2   |
 | `pnpm run e2e`                 | Build + Nitro + a11y + browser-smoke        |
 | `pnpm run check:env`           | Valida `.env.example`                       |
+| `pnpm run catalog:export`      | Instantánea JSON del catálogo publicado     |
+| `pnpm run catalog:capture`     | Valida un lote JSON; no escribe fichas      |
 | `make validate`                | lint + test + build + smoke                 |
 
 ## Variables de entorno

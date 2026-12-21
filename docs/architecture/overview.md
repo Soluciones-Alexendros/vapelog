@@ -19,6 +19,8 @@ más las fotos en `public/catalog/`.
 - `spec-def.ts` / `specs.ts` — plantilla de ficha y filas comparables.
 - `logic.ts` — cruce dispositivo↔coil y recomendaciones de líquido.
 - `search.ts` — búsqueda por característica.
+- `capture.ts` / `catalog-export.ts` — lote de captación y exportación de uso
+  ([ADR-0019](./decisions/ADR-0019-captura-catalogo.md)).
 
 Regla: si no hay fuente, no se inventa el dato (`Sin dato publicado`).
 

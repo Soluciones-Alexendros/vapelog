@@ -20,13 +20,13 @@ runtime ni autenticación.
 
 ## Mapa
 
-| Área          | Ubicación                     |
-| ------------- | ----------------------------- |
-| Rutas         | `src/routes/`                 |
-| Fichas / UI   | `src/components/`             |
-| Catálogo      | `src/data/catalog.ts` + specs |
-| Tokens / tema | `src/styles.css` (ADR-0016)   |
-| Smoke / env   | `scripts/`                    |
+| Área          | Ubicación                                              |
+| ------------- | ------------------------------------------------------ |
+| Rutas         | `src/routes/`                                          |
+| Fichas / UI   | `src/components/`                                      |
+| Catálogo      | `src/data/catalog.ts` + specs + captura (`capture.ts`) |
+| Tokens / tema | `src/styles.css` (ADR-0016)                            |
+| Smoke / env   | `scripts/`                                             |
 
 ## Detalle
 
