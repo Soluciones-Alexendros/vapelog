@@ -12,6 +12,14 @@ Este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+## [0.16.0] - 2026-12-21
+
+### Cambios
+
+- test: cubre funciones y acciones unitarias (#61)
+- feat(catalog): JSON como fuente de verdad, evidencia y retirada sin fuente (#60)
+- chore(deps): lock file maintenance (#58)
+
 ## [0.15.2] - 2026-12-03
 
 ### Cambios
