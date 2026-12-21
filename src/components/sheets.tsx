@@ -1148,6 +1148,8 @@ function heroChips(item: CatalogItem) {
         published: true,
         unit: "W",
         confidence: null,
+        evidence: source?.evidence ?? null,
+        consultedAtDisplay: source?.consultedAtDisplay ?? EMPTY,
       });
     }
   }

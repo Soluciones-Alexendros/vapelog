@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Genera public/sitemap.xml en frío (sin build previo) a partir del catálogo.
 // Deriva las fichas importando src/data/catalog.ts con el type-stripping de
-// Node (>= 22.18); si no está disponible, cae a un parser de las fuentes.
-import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+// Node (>= 22.18); si no está disponible, lee src/data/records/*.json.
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -61,74 +61,22 @@ async function loadCatalogFromModule() {
   };
 }
 
-function findArrayBody(source, exportName) {
-  const marker = new RegExp(`export\\s+const\\s+${exportName}\\b[\\s\\S]*?=\\s*\\[`);
-  const match = marker.exec(source);
-  if (!match) return "";
-  const start = match.index + match[0].length;
-  let depth = 1;
-  let quote = null;
-  let i = start;
-  for (; i < source.length && depth > 0; i++) {
-    const ch = source[i];
-    if (quote) {
-      if (ch === "\\") i++;
-      else if (ch === quote) quote = null;
-      continue;
-    }
-    if (ch === '"' || ch === "'" || ch === "`") quote = ch;
-    else if (ch === "[") depth++;
-    else if (ch === "]") depth--;
-  }
-  return source.slice(start, i - 1);
-}
-
-function slugsFromBody(body) {
-  const found = new Set();
-  for (const m of body.matchAll(/slug:\s*["']([^"']+)["']/g)) found.add(m[1]);
-  for (const m of body.matchAll(/coilPod\(\s*["'][^"']*["']\s*,\s*["']([^"']+)["']/g)) {
-    found.add(m[1]);
-  }
-  return [...found];
-}
-
-async function readSource(fileName) {
-  return readFile(join(DATA_DIR, fileName), "utf8");
-}
-
 async function loadCatalogFromSource() {
-  const [catalog, expansion, heads] = await Promise.all([
-    readSource("catalog.ts"),
-    readSource("expansion.ts"),
-    readSource("heads.ts"),
+  const recordsDir = join(DATA_DIR, "records");
+  const readRecords = async (name) => JSON.parse(await readFile(join(recordsDir, name), "utf8"));
+  const [devicesJson, coilsJson, liquidsJson, partsJson] = await Promise.all([
+    readRecords("devices.json"),
+    readRecords("coils.json"),
+    readRecords("liquids.json"),
+    readRecords("parts.json"),
   ]);
 
-  const liquidsFiles = (await readdir(DATA_DIR)).filter((name) => /^liquids-.*\.ts$/.test(name));
-  const liquidSource = await Promise.all(liquidsFiles.map((name) => readSource(name)));
-
-  const devices = [
-    ...slugsFromBody(findArrayBody(catalog, "devices")),
-    ...slugsFromBody(findArrayBody(expansion, "extraDevices")),
-  ];
-  const coils = [
-    ...slugsFromBody(findArrayBody(catalog, "coils")),
-    ...slugsFromBody(findArrayBody(expansion, "extraCoils")),
-    ...slugsFromBody(findArrayBody(heads, "headCoils")),
-  ];
-  const liquids = [...slugsFromBody(findArrayBody(catalog, "liquids"))];
-  for (const source of liquidSource) {
-    for (const m of source.matchAll(/export\s+const\s+(\w*Liquids)\b/g)) {
-      liquids.push(...slugsFromBody(findArrayBody(source, m[1])));
-    }
-  }
-  const parts = [...slugsFromBody(findArrayBody(expansion, "extraParts"))];
-
   return {
-    source: "source",
-    devices,
-    coils,
-    liquids,
-    parts,
+    source: "json",
+    devices: slugsOf(devicesJson),
+    coils: slugsOf(coilsJson),
+    liquids: slugsOf(liquidsJson),
+    parts: slugsOf(partsJson),
   };
 }
 

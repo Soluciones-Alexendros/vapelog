@@ -24,7 +24,7 @@ describe("catalog-capture CLI", () => {
       file,
       JSON.stringify({
         captureSchemaVersion: "1.0.0",
-        catalogSchemaVersion: "1.4.0",
+        catalogSchemaVersion: "1.5.0",
         catalogRevision: null,
         capturedAt: "2026-12-21T00:00:00Z",
         operatorNote: null,

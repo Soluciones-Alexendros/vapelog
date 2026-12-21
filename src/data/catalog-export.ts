@@ -1,5 +1,5 @@
 /**
- * Instantánea de uso/integración. Deriva del catálogo TypeScript; no añade fichas.
+ * Instantánea de uso/integración. Deriva del JSON publicado; no añade fichas.
  */
 import {
   brands,
@@ -10,7 +10,9 @@ import {
   parts,
   platforms,
   taxa,
+  withdrawnRecords,
 } from "./catalog.ts";
+import type { WithdrawnRecord } from "./catalog.ts";
 import { hasCatalogPhoto } from "./images.ts";
 import { catalogSources, type CatalogSource } from "./source-registry.ts";
 import type { Brand, Coil, Device, Genre, Liquid, Part, Platform, Taxon } from "./types.ts";
@@ -41,6 +43,7 @@ export interface CatalogExport {
   };
   sources: CatalogSource[];
   photos: CatalogExportPhoto[];
+  withdrawn: WithdrawnRecord[];
 }
 
 export function exportCatalog(): CatalogExport {
@@ -63,5 +66,6 @@ export function exportCatalog(): CatalogExport {
     },
     sources: catalogSources(items),
     photos: items.map((item) => ({ slug: item.slug, hasPhoto: hasCatalogPhoto(item.slug) })),
+    withdrawn: [...withdrawnRecords],
   };
 }

@@ -161,6 +161,6 @@ describe("export and provenance audit", () => {
     const warnings = auditPublishedProvenance().filter(
       (issue) => issue.code === "published_missing_source",
     );
-    assert.equal(warnings.length, 7);
+    assert.equal(warnings.length, 0);
   });
 });

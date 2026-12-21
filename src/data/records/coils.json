@@ -1,0 +1,3000 @@
+[
+  {
+    "domain": "coil",
+    "id": "xros-04",
+    "slug": "xros-corex-0-4",
+    "archiveId": "A510-COIL-XROS04",
+    "brandId": "vaporesso",
+    "name": "XROS 0,4 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.xros",
+    "summary": "Cápsula XROS de 0,4 Ω para una calada más abierta. El dispositivo XROS 4 la admite dentro de su techo de 30 W.",
+    "confidence": "distribuidor",
+    "sources": [
+      {
+        "label": "Ecigone — ficha XROS 4",
+        "url": "https://ecigone.co.uk/products/vaporesso-xros-4-pod-vape-kit"
+      },
+      {
+        "label": "Vape Superstore — ficha XROS 4",
+        "url": "https://www.vapesuperstore.co.uk/products/xros-4-pod-kit-by-vaporesso"
+      }
+    ],
+    "caveats": [
+      "No se publica un rango de vatios propio. El techo es el del dispositivo de esa plataforma."
+    ],
+    "tags": ["rdl", "0.4ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["xros"],
+    "ohms": 0.4,
+    "wattMin": null,
+    "wattMax": null,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "xros-06",
+    "slug": "xros-corex-0-6",
+    "archiveId": "A510-COIL-XROS06",
+    "brandId": "vaporesso",
+    "name": "XROS 0,6 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.xros",
+    "summary": "Cápsula XROS de 0,6 Ω, descrita por distribuidores como MTL holgado o RDL suave.",
+    "confidence": "distribuidor",
+    "sources": [
+      {
+        "label": "Ecigone — ficha XROS 4",
+        "url": "https://ecigone.co.uk/products/vaporesso-xros-4-pod-vape-kit"
+      },
+      {
+        "label": "Vape Superstore — ficha XROS 4",
+        "url": "https://www.vapesuperstore.co.uk/products/xros-4-pod-kit-by-vaporesso"
+      }
+    ],
+    "caveats": [
+      "No se publica un rango de vatios propio. El techo es el del dispositivo de esa plataforma."
+    ],
+    "tags": ["rdl", "0.6ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["xros"],
+    "ohms": 0.6,
+    "wattMin": null,
+    "wattMax": null,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "xros-08",
+    "slug": "xros-corex-0-8",
+    "archiveId": "A510-COIL-XROS08",
+    "brandId": "vaporesso",
+    "name": "XROS 0,8 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.xros",
+    "summary": "Cápsula XROS de 0,8 Ω, la referencia MTL más citada para sales en esta serie.",
+    "confidence": "distribuidor",
+    "sources": [
+      {
+        "label": "Ecigone — ficha XROS 4",
+        "url": "https://ecigone.co.uk/products/vaporesso-xros-4-pod-vape-kit"
+      },
+      {
+        "label": "Vape Superstore — ficha XROS 4",
+        "url": "https://www.vapesuperstore.co.uk/products/xros-4-pod-kit-by-vaporesso"
+      }
+    ],
+    "caveats": [
+      "No se publica un rango de vatios propio. El techo es el del dispositivo de esa plataforma."
+    ],
+    "tags": ["mtl", "0.8ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["xros"],
+    "ohms": 0.8,
+    "wattMin": null,
+    "wattMax": null,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "xros-10",
+    "slug": "xros-corex-1-0",
+    "archiveId": "A510-COIL-XROS10",
+    "brandId": "vaporesso",
+    "name": "XROS 1,0 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.xros",
+    "summary": "Cápsula XROS de 1,0 Ω para MTL cerrado.",
+    "confidence": "distribuidor",
+    "sources": [
+      {
+        "label": "Ecigone — ficha XROS 4",
+        "url": "https://ecigone.co.uk/products/vaporesso-xros-4-pod-vape-kit"
+      },
+      {
+        "label": "Vape Superstore — ficha XROS 4",
+        "url": "https://www.vapesuperstore.co.uk/products/xros-4-pod-kit-by-vaporesso"
+      }
+    ],
+    "caveats": [
+      "No se publica un rango de vatios propio. El techo es el del dispositivo de esa plataforma."
+    ],
+    "tags": ["mtl", "1ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["xros"],
+    "ohms": 1,
+    "wattMin": null,
+    "wattMax": null,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "xros-12",
+    "slug": "xros-corex-1-2",
+    "archiveId": "A510-COIL-XROS12",
+    "brandId": "vaporesso",
+    "name": "XROS 1,2 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.xros",
+    "summary": "Cápsula XROS de 1,2 Ω, la más cerrada de la serie citada.",
+    "confidence": "distribuidor",
+    "sources": [
+      {
+        "label": "Ecigone — ficha XROS 4",
+        "url": "https://ecigone.co.uk/products/vaporesso-xros-4-pod-vape-kit"
+      },
+      {
+        "label": "Vape Superstore — ficha XROS 4",
+        "url": "https://www.vapesuperstore.co.uk/products/xros-4-pod-kit-by-vaporesso"
+      }
+    ],
+    "caveats": [
+      "No se publica un rango de vatios propio. El techo es el del dispositivo de esa plataforma."
+    ],
+    "tags": ["mtl", "1.2ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["xros"],
+    "ohms": 1.2,
+    "wattMin": null,
+    "wattMax": null,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "xlim-04",
+    "slug": "xlim-0-4",
+    "archiveId": "A510-COIL-XLIM04",
+    "brandId": "oxva",
+    "name": "XLIM 0,4 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.xlim",
+    "summary": "Cartucho XLIM de 0,4 Ω. OXVA lo recomienda a 26–30 W, RDL, y no en todos los kits antiguos de la serie.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "OXVA — cartucho XLIM",
+        "url": "https://www.oxva.com/es/pages/xlim-refillable-cartridge"
+      }
+    ],
+    "caveats": [
+      "OXVA indica que XLIM SE, XLIM SQ y XLIM Pod no aceptan el cartucho de 0,4 Ω. Pro 2, SQ Pro 2 y Go 2 sí están en la lista de compatibles de la página de cartuchos."
+    ],
+    "tags": ["rdl", "0.4ohm", "oxva"],
+    "status": "referenciado",
+    "platformIds": ["xlim-04"],
+    "ohms": 0.4,
+    "wattMin": 26,
+    "wattMax": 30,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "xlim-06",
+    "slug": "xlim-0-6",
+    "archiveId": "A510-COIL-XLIM06",
+    "brandId": "oxva",
+    "name": "XLIM 0,6 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.xlim",
+    "summary": "Cartucho XLIM de 0,6 Ω. OXVA lo sitúa en 20–25 W, entre MTL y RDL.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "OXVA — cartucho XLIM",
+        "url": "https://www.oxva.com/es/pages/xlim-refillable-cartridge"
+      }
+    ],
+    "caveats": ["Ventana de vatios tomada de la página de cartuchos, no del PDF del Pro 2."],
+    "tags": ["rdl", "0.6ohm", "oxva"],
+    "status": "referenciado",
+    "platformIds": ["xlim"],
+    "ohms": 0.6,
+    "wattMin": 20,
+    "wattMax": 25,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "xlim-08",
+    "slug": "xlim-0-8",
+    "archiveId": "A510-COIL-XLIM08",
+    "brandId": "oxva",
+    "name": "XLIM 0,8 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.xlim",
+    "summary": "Cartucho XLIM de 0,8 Ω para sales en MTL. OXVA lo sitúa en 12–16 W.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "OXVA — cartucho XLIM",
+        "url": "https://www.oxva.com/es/pages/xlim-refillable-cartridge"
+      }
+    ],
+    "caveats": ["Ventana de vatios tomada de la página de cartuchos, no del PDF del Pro 2."],
+    "tags": ["mtl", "0.8ohm", "oxva"],
+    "status": "referenciado",
+    "platformIds": ["xlim"],
+    "ohms": 0.8,
+    "wattMin": 12,
+    "wattMax": 16,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "xlim-12",
+    "slug": "xlim-1-2",
+    "archiveId": "A510-COIL-XLIM12",
+    "brandId": "oxva",
+    "name": "XLIM 1,2 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.xlim",
+    "summary": "Cartucho XLIM de 1,2 Ω para MTL cerrado con sales. OXVA lo sitúa en 10–12 W.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "OXVA — cartucho XLIM",
+        "url": "https://www.oxva.com/es/pages/xlim-refillable-cartridge"
+      }
+    ],
+    "caveats": ["Ventana de vatios tomada de la página de cartuchos, no del PDF del Pro 2."],
+    "tags": ["mtl", "1.2ohm", "oxva"],
+    "status": "referenciado",
+    "platformIds": ["xlim"],
+    "ohms": 1.2,
+    "wattMin": 10,
+    "wattMax": 12,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "z-02",
+    "slug": "geekvape-z-0-2",
+    "archiveId": "A510-COIL-Z02",
+    "brandId": "geekvape",
+    "name": "Z 0,2 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.z",
+    "summary": "Coil de malla 0,2 Ω de la serie Z. El PDF de Geekvape la sitúa en 70–80 W y la asocia al tanque Z sub-ohm y al kit L200, entre otros.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      },
+      {
+        "label": "Geekvape Store — FAQ serie Z",
+        "url": "https://store.geekvape.com/blogs/faq-products/faq-geekvape-z-series-coil"
+      }
+    ],
+    "caveats": [
+      "La serie Z no es universal entre todos los tanques de la marca. Esta ficha sigue el PDF: tanque Z y kit L200.",
+      "La FAQ de la marca describe la Z 0,2 como malla simple, frente a la 0,25 de doble malla."
+    ],
+    "tags": ["z", "mesh", "dl", "510", "subohm"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-z"],
+    "ohms": 0.2,
+    "wattMin": 70,
+    "wattMax": 80,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "z-025",
+    "slug": "geekvape-z-0-25",
+    "archiveId": "A510-COIL-Z025",
+    "brandId": "geekvape",
+    "name": "Z 0,25 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.z",
+    "summary": "Coil de doble malla a 0,25 Ω. El PDF la sitúa en 45–57 W y la asocia al kit L200. La FAQ la distingue de la 0,2 de malla simple.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      },
+      {
+        "label": "Geekvape Store — FAQ serie Z",
+        "url": "https://store.geekvape.com/blogs/faq-products/faq-geekvape-z-series-coil"
+      }
+    ],
+    "caveats": [
+      "El PDF excluye esta resistencia de algunos tanques P sub-ohm. No asumir que toda coil Z entra en todo tanque Z."
+    ],
+    "tags": ["z", "mesh", "dl", "510"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-z"],
+    "ohms": 0.25,
+    "wattMin": 45,
+    "wattMax": 57,
+    "wireKind": "doble-malla",
+    "wireMaterial": null,
+    "build": "doble-malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "z-04",
+    "slug": "geekvape-z-0-4",
+    "archiveId": "A510-COIL-Z04",
+    "brandId": "geekvape",
+    "name": "Z 0,4 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.z",
+    "summary": "Coil Z de 0,4 Ω recomendada a 50–60 W en la FAQ y en el PDF. El PDF la asocia al tanque Z sub-ohm.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      },
+      {
+        "label": "Geekvape Store — FAQ serie Z",
+        "url": "https://store.geekvape.com/blogs/faq-products/faq-geekvape-z-series-coil"
+      }
+    ],
+    "caveats": [
+      "En el kit L200 entra porque ese kit monta el tanque Z, no porque la coil se conecte al mod."
+    ],
+    "tags": ["z", "mesh", "dl", "510"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-z"],
+    "ohms": 0.4,
+    "wattMin": 50,
+    "wattMax": 60,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gtx-015",
+    "slug": "vaporesso-gtx-0-15",
+    "archiveId": "A510-COIL-GTX015",
+    "brandId": "vaporesso",
+    "name": "GTX 0,15 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gtx",
+    "summary": "Coil GTX de 0,15 Ω. Sub-ohm de pulmón. La tabla cita 70 W como punto dulce. No entra en un pod XROS: esa serie sella la resistencia dentro de la cápsula COREX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Ecigone — tabla GTX atribuida a Vaporesso",
+        "url": "https://ecigone.co.uk/products/vaporesso-gtx-coil-5pcs"
+      }
+    ],
+    "caveats": [
+      "La ventana sale de una ficha de distribuidor que la presenta como la publicada por Vaporesso. No se abrió un PDF de la marca en esta pasada.",
+      "0,15, 0,2 y 0,3 Ω existen también en doble malla, con ficha propia. La ventana de vatios grabada coincide.",
+      "Hay tanques GTX con rosca 510 y pods propietarios. El cruce eléctrico no sustituye al atomizador."
+    ],
+    "tags": ["dl", "0.15ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gtx"],
+    "ohms": 0.15,
+    "wattMin": 60,
+    "wattMax": 75,
+    "wireKind": "malla",
+    "wireMaterial": "NiCr",
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": 5
+  },
+  {
+    "domain": "coil",
+    "id": "gtx-02",
+    "slug": "vaporesso-gtx-0-2",
+    "archiveId": "A510-COIL-GTX02",
+    "brandId": "vaporesso",
+    "name": "GTX 0,2 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gtx",
+    "summary": "Coil GTX de 0,2 Ω. Pulmón. Punto dulce citado: 55 W. No entra en un pod XROS: esa serie sella la resistencia dentro de la cápsula COREX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Ecigone — tabla GTX atribuida a Vaporesso",
+        "url": "https://ecigone.co.uk/products/vaporesso-gtx-coil-5pcs"
+      }
+    ],
+    "caveats": [
+      "La ventana sale de una ficha de distribuidor que la presenta como la publicada por Vaporesso. No se abrió un PDF de la marca en esta pasada.",
+      "0,15, 0,2 y 0,3 Ω existen también en doble malla, con ficha propia. La ventana de vatios grabada coincide.",
+      "Hay tanques GTX con rosca 510 y pods propietarios. El cruce eléctrico no sustituye al atomizador."
+    ],
+    "tags": ["dl", "0.2ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gtx"],
+    "ohms": 0.2,
+    "wattMin": 45,
+    "wattMax": 60,
+    "wireKind": "malla",
+    "wireMaterial": "NiCr",
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": 5
+  },
+  {
+    "domain": "coil",
+    "id": "gtx-03",
+    "slug": "vaporesso-gtx-0-3",
+    "archiveId": "A510-COIL-GTX03",
+    "brandId": "vaporesso",
+    "name": "GTX 0,3 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gtx",
+    "summary": "Coil GTX de 0,3 Ω. Pulmón. Punto dulce citado: 40 W. No entra en un pod XROS: esa serie sella la resistencia dentro de la cápsula COREX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Ecigone — tabla GTX atribuida a Vaporesso",
+        "url": "https://ecigone.co.uk/products/vaporesso-gtx-coil-5pcs"
+      }
+    ],
+    "caveats": [
+      "La ventana sale de una ficha de distribuidor que la presenta como la publicada por Vaporesso. No se abrió un PDF de la marca en esta pasada.",
+      "0,15, 0,2 y 0,3 Ω existen también en doble malla, con ficha propia. La ventana de vatios grabada coincide.",
+      "Hay tanques GTX con rosca 510 y pods propietarios. El cruce eléctrico no sustituye al atomizador."
+    ],
+    "tags": ["dl", "0.3ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gtx"],
+    "ohms": 0.3,
+    "wattMin": 32,
+    "wattMax": 45,
+    "wireKind": "malla",
+    "wireMaterial": "NiCr",
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": 5
+  },
+  {
+    "domain": "coil",
+    "id": "gtx-04",
+    "slug": "vaporesso-gtx-0-4",
+    "archiveId": "A510-COIL-GTX04",
+    "brandId": "vaporesso",
+    "name": "GTX 0,4 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gtx",
+    "summary": "Coil GTX de 0,4 Ω. Pulmón restringido. Punto dulce citado: 30 W. No entra en un pod XROS: esa serie sella la resistencia dentro de la cápsula COREX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Ecigone — tabla GTX atribuida a Vaporesso",
+        "url": "https://ecigone.co.uk/products/vaporesso-gtx-coil-5pcs"
+      }
+    ],
+    "caveats": [
+      "La ventana sale de una ficha de distribuidor que la presenta como la publicada por Vaporesso. No se abrió un PDF de la marca en esta pasada.",
+      "0,15, 0,2 y 0,3 Ω existen también en doble malla, con ficha propia. La ventana de vatios grabada coincide.",
+      "Hay tanques GTX con rosca 510 y pods propietarios. El cruce eléctrico no sustituye al atomizador."
+    ],
+    "tags": ["rdl", "0.4ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gtx"],
+    "ohms": 0.4,
+    "wattMin": 26,
+    "wattMax": 32,
+    "wireKind": "malla",
+    "wireMaterial": "FeCrAl",
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": 5
+  },
+  {
+    "domain": "coil",
+    "id": "gtx-06",
+    "slug": "vaporesso-gtx-0-6",
+    "archiveId": "A510-COIL-GTX06",
+    "brandId": "vaporesso",
+    "name": "GTX 0,6 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gtx",
+    "summary": "Coil GTX de 0,6 Ω. MTL holgado. Punto dulce citado: 24 W. No entra en un pod XROS: esa serie sella la resistencia dentro de la cápsula COREX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Ecigone — tabla GTX atribuida a Vaporesso",
+        "url": "https://ecigone.co.uk/products/vaporesso-gtx-coil-5pcs"
+      }
+    ],
+    "caveats": [
+      "La ventana sale de una ficha de distribuidor que la presenta como la publicada por Vaporesso. No se abrió un PDF de la marca en esta pasada.",
+      "0,15, 0,2 y 0,3 Ω existen también en doble malla, con ficha propia. La ventana de vatios grabada coincide.",
+      "Hay tanques GTX con rosca 510 y pods propietarios. El cruce eléctrico no sustituye al atomizador."
+    ],
+    "tags": ["rdl", "0.6ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gtx"],
+    "ohms": 0.6,
+    "wattMin": 20,
+    "wattMax": 26,
+    "wireKind": "malla",
+    "wireMaterial": "FeCrAl",
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": 5
+  },
+  {
+    "domain": "coil",
+    "id": "gtx-08",
+    "slug": "vaporesso-gtx-0-8",
+    "archiveId": "A510-COIL-GTX08",
+    "brandId": "vaporesso",
+    "name": "GTX 0,8 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gtx",
+    "summary": "Coil GTX de 0,8 Ω. MTL. Punto dulce citado: 16 W. No entra en un pod XROS: esa serie sella la resistencia dentro de la cápsula COREX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Ecigone — tabla GTX atribuida a Vaporesso",
+        "url": "https://ecigone.co.uk/products/vaporesso-gtx-coil-5pcs"
+      }
+    ],
+    "caveats": [
+      "La ventana sale de una ficha de distribuidor que la presenta como la publicada por Vaporesso. No se abrió un PDF de la marca en esta pasada.",
+      "0,15, 0,2 y 0,3 Ω existen también en doble malla, con ficha propia. La ventana de vatios grabada coincide.",
+      "Hay tanques GTX con rosca 510 y pods propietarios. El cruce eléctrico no sustituye al atomizador."
+    ],
+    "tags": ["mtl", "0.8ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gtx"],
+    "ohms": 0.8,
+    "wattMin": 12,
+    "wattMax": 16,
+    "wireKind": "malla",
+    "wireMaterial": "FeCrAl",
+    "build": "malla",
+    "draws": ["MTL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": 5
+  },
+  {
+    "domain": "coil",
+    "id": "gtx-12",
+    "slug": "vaporesso-gtx-1-2",
+    "archiveId": "A510-COIL-GTX12",
+    "brandId": "vaporesso",
+    "name": "GTX 1,2 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gtx",
+    "summary": "Coil GTX de 1,2 Ω. MTL cerrado. Punto dulce citado: 11 W. No entra en un pod XROS: esa serie sella la resistencia dentro de la cápsula COREX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Ecigone — tabla GTX atribuida a Vaporesso",
+        "url": "https://ecigone.co.uk/products/vaporesso-gtx-coil-5pcs"
+      }
+    ],
+    "caveats": [
+      "La ventana sale de una ficha de distribuidor que la presenta como la publicada por Vaporesso. No se abrió un PDF de la marca en esta pasada.",
+      "0,15, 0,2 y 0,3 Ω existen también en doble malla, con ficha propia. La ventana de vatios grabada coincide.",
+      "Hay tanques GTX con rosca 510 y pods propietarios. El cruce eléctrico no sustituye al atomizador."
+    ],
+    "tags": ["mtl", "1.2ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gtx"],
+    "ohms": 1.2,
+    "wattMin": 8,
+    "wattMax": 12,
+    "wireKind": "malla",
+    "wireMaterial": "FeCrAl",
+    "build": "malla",
+    "draws": ["MTL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": 5
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-vm6",
+    "slug": "voopoo-pnp-vm6",
+    "archiveId": "A510-COIL-PNP-VM6",
+    "brandId": "voopoo",
+    "name": "PnP-VM6",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "PnP-VM6, 0,15 Ω, encaje a presión de la plataforma PnP. No es una coil de rosca: va dentro del pod o del tanque PnP.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://m.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "El render oficial del VM6 graba 55–70 W. Otro bloque de la misma página dice 60–80 W.",
+      "VM1 también aparece como 28–36 W en otro bloque. Aquí queda 32–40 W.",
+      "VM3 aparece como 25–32 W y como 25–35 W. Aquí queda 25–35 W.",
+      "Existen tanques PnP con rosca 510 que esta ficha no da de alta. El cruce nativo es con el pod Drag X."
+    ],
+    "tags": ["dl", "0.15ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.15,
+    "wattMin": 55,
+    "wattMax": 70,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-vm5",
+    "slug": "voopoo-pnp-vm5",
+    "archiveId": "A510-COIL-PNP-VM5",
+    "brandId": "voopoo",
+    "name": "PnP-VM5",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "PnP-VM5, 0,2 Ω, encaje a presión de la plataforma PnP. No es una coil de rosca: va dentro del pod o del tanque PnP.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://m.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "El render oficial del VM6 graba 55–70 W. Otro bloque de la misma página dice 60–80 W.",
+      "VM1 también aparece como 28–36 W en otro bloque. Aquí queda 32–40 W.",
+      "VM3 aparece como 25–32 W y como 25–35 W. Aquí queda 25–35 W.",
+      "Existen tanques PnP con rosca 510 que esta ficha no da de alta. El cruce nativo es con el pod Drag X."
+    ],
+    "tags": ["dl", "0.2ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.2,
+    "wattMin": 40,
+    "wattMax": 60,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-vm1",
+    "slug": "voopoo-pnp-vm1",
+    "archiveId": "A510-COIL-PNP-VM1",
+    "brandId": "voopoo",
+    "name": "PnP-VM1",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "PnP-VM1, 0,3 Ω, encaje a presión de la plataforma PnP. No es una coil de rosca: va dentro del pod o del tanque PnP.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://m.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "El render oficial del VM6 graba 55–70 W. Otro bloque de la misma página dice 60–80 W.",
+      "VM1 también aparece como 28–36 W en otro bloque. Aquí queda 32–40 W.",
+      "VM3 aparece como 25–32 W y como 25–35 W. Aquí queda 25–35 W.",
+      "Existen tanques PnP con rosca 510 que esta ficha no da de alta. El cruce nativo es con el pod Drag X."
+    ],
+    "tags": ["dl", "0.3ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.3,
+    "wattMin": 32,
+    "wattMax": 40,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-vm3",
+    "slug": "voopoo-pnp-vm3",
+    "archiveId": "A510-COIL-PNP-VM3",
+    "brandId": "voopoo",
+    "name": "PnP-VM3",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "PnP-VM3, 0,45 Ω, encaje a presión de la plataforma PnP. No es una coil de rosca: va dentro del pod o del tanque PnP.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://m.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "El render oficial del VM6 graba 55–70 W. Otro bloque de la misma página dice 60–80 W.",
+      "VM1 también aparece como 28–36 W en otro bloque. Aquí queda 32–40 W.",
+      "VM3 aparece como 25–32 W y como 25–35 W. Aquí queda 25–35 W.",
+      "Existen tanques PnP con rosca 510 que esta ficha no da de alta. El cruce nativo es con el pod Drag X."
+    ],
+    "tags": ["rdl", "0.45ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.45,
+    "wattMin": 25,
+    "wattMax": 35,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-vm4",
+    "slug": "voopoo-pnp-vm4",
+    "archiveId": "A510-COIL-PNP-VM4",
+    "brandId": "voopoo",
+    "name": "PnP-VM4",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "PnP-VM4, 0,6 Ω, encaje a presión de la plataforma PnP. No es una coil de rosca: va dentro del pod o del tanque PnP.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://m.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "El render oficial del VM6 graba 55–70 W. Otro bloque de la misma página dice 60–80 W.",
+      "VM1 también aparece como 28–36 W en otro bloque. Aquí queda 32–40 W.",
+      "VM3 aparece como 25–32 W y como 25–35 W. Aquí queda 25–35 W.",
+      "Existen tanques PnP con rosca 510 que esta ficha no da de alta. El cruce nativo es con el pod Drag X."
+    ],
+    "tags": ["rdl", "0.6ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.6,
+    "wattMin": 20,
+    "wattMax": 28,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-tm1",
+    "slug": "voopoo-pnp-tm1",
+    "archiveId": "A510-COIL-PNP-TM1",
+    "brandId": "voopoo",
+    "name": "PnP-TM1",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "PnP-TM1, 0,6 Ω, encaje a presión de la plataforma PnP. No es una coil de rosca: va dentro del pod o del tanque PnP.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://m.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "El render oficial del VM6 graba 55–70 W. Otro bloque de la misma página dice 60–80 W.",
+      "VM1 también aparece como 28–36 W en otro bloque. Aquí queda 32–40 W.",
+      "VM3 aparece como 25–32 W y como 25–35 W. Aquí queda 25–35 W.",
+      "Existen tanques PnP con rosca 510 que esta ficha no da de alta. El cruce nativo es con el pod Drag X."
+    ],
+    "tags": ["rdl", "0.6ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.6,
+    "wattMin": 20,
+    "wattMax": 25,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-tm2",
+    "slug": "voopoo-pnp-tm2",
+    "archiveId": "A510-COIL-PNP-TM2",
+    "brandId": "voopoo",
+    "name": "PnP-TM2",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "PnP-TM2, 0,8 Ω, encaje a presión de la plataforma PnP. No es una coil de rosca: va dentro del pod o del tanque PnP.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://m.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "El render oficial del VM6 graba 55–70 W. Otro bloque de la misma página dice 60–80 W.",
+      "VM1 también aparece como 28–36 W en otro bloque. Aquí queda 32–40 W.",
+      "VM3 aparece como 25–32 W y como 25–35 W. Aquí queda 25–35 W.",
+      "Existen tanques PnP con rosca 510 que esta ficha no da de alta. El cruce nativo es con el pod Drag X."
+    ],
+    "tags": ["mtl", "0.8ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.8,
+    "wattMin": 12,
+    "wattMax": 18,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-tr1",
+    "slug": "voopoo-pnp-tr1",
+    "archiveId": "A510-COIL-PNP-TR1",
+    "brandId": "voopoo",
+    "name": "PnP-TR1",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "PnP-TR1, 1,2 Ω, encaje a presión de la plataforma PnP. No es una coil de rosca: va dentro del pod o del tanque PnP.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://m.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "El render oficial del VM6 graba 55–70 W. Otro bloque de la misma página dice 60–80 W.",
+      "VM1 también aparece como 28–36 W en otro bloque. Aquí queda 32–40 W.",
+      "VM3 aparece como 25–32 W y como 25–35 W. Aquí queda 25–35 W.",
+      "Existen tanques PnP con rosca 510 que esta ficha no da de alta. El cruce nativo es con el pod Drag X."
+    ],
+    "tags": ["mtl", "1.2ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 1.2,
+    "wattMin": 10,
+    "wattMax": 15,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "b-015",
+    "slug": "geekvape-b-0-15",
+    "archiveId": "A510-COIL-B015",
+    "brandId": "geekvape",
+    "name": "B 0,15 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.b",
+    "summary": "Coil serie B de 0,15 Ω (Boost). Misma interfaz que la versión anterior: Geekvape dice que son intercambiables. No es una coil Z.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — B Series Coil",
+        "url": "https://www.geekvape.com/product/b-series-coil/"
+      }
+    ],
+    "caveats": [
+      "La página asocia la serie a cartucho Boost, Hero, Force y a tanques Z Nano 2, Z Nano 3 y Z Nano MTL. El tanque Z del kit L200 no está en esa lista.",
+      "0,6 Ω figura dos veces, Boost y MTL, con la misma ventana 15–25 W. Una sola ficha.",
+      "La vida útil citada por la marca es orientativa (50–60 ml en Boost, 20–30 ml en MTL), no una garantía"
+    ],
+    "tags": ["dl", "0.15ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-b"],
+    "ohms": 0.15,
+    "wattMin": 60,
+    "wattMax": 75,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "b-02",
+    "slug": "geekvape-b-0-2",
+    "archiveId": "A510-COIL-B02",
+    "brandId": "geekvape",
+    "name": "B 0,2 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.b",
+    "summary": "Coil serie B de 0,2 Ω (Boost). Misma interfaz que la versión anterior: Geekvape dice que son intercambiables. No es una coil Z.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — B Series Coil",
+        "url": "https://www.geekvape.com/product/b-series-coil/"
+      }
+    ],
+    "caveats": [
+      "La página asocia la serie a cartucho Boost, Hero, Force y a tanques Z Nano 2, Z Nano 3 y Z Nano MTL. El tanque Z del kit L200 no está en esa lista.",
+      "0,6 Ω figura dos veces, Boost y MTL, con la misma ventana 15–25 W. Una sola ficha.",
+      "La vida útil citada por la marca es orientativa (50–60 ml en Boost, 20–30 ml en MTL), no una garantía"
+    ],
+    "tags": ["dl", "0.2ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-b"],
+    "ohms": 0.2,
+    "wattMin": 50,
+    "wattMax": 58,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "b-03",
+    "slug": "geekvape-b-0-3",
+    "archiveId": "A510-COIL-B03",
+    "brandId": "geekvape",
+    "name": "B 0,3 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.b",
+    "summary": "Coil serie B de 0,3 Ω (Boost). Misma interfaz que la versión anterior: Geekvape dice que son intercambiables. No es una coil Z.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — B Series Coil",
+        "url": "https://www.geekvape.com/product/b-series-coil/"
+      }
+    ],
+    "caveats": [
+      "La página asocia la serie a cartucho Boost, Hero, Force y a tanques Z Nano 2, Z Nano 3 y Z Nano MTL. El tanque Z del kit L200 no está en esa lista.",
+      "0,6 Ω figura dos veces, Boost y MTL, con la misma ventana 15–25 W. Una sola ficha.",
+      "La vida útil citada por la marca es orientativa (50–60 ml en Boost, 20–30 ml en MTL), no una garantía"
+    ],
+    "tags": ["dl", "0.3ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-b"],
+    "ohms": 0.3,
+    "wattMin": 30,
+    "wattMax": 38,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "b-04",
+    "slug": "geekvape-b-0-4",
+    "archiveId": "A510-COIL-B04",
+    "brandId": "geekvape",
+    "name": "B 0,4 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.b",
+    "summary": "Coil serie B de 0,4 Ω (Boost). Misma interfaz que la versión anterior: Geekvape dice que son intercambiables. No es una coil Z.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — B Series Coil",
+        "url": "https://www.geekvape.com/product/b-series-coil/"
+      }
+    ],
+    "caveats": [
+      "La página asocia la serie a cartucho Boost, Hero, Force y a tanques Z Nano 2, Z Nano 3 y Z Nano MTL. El tanque Z del kit L200 no está en esa lista.",
+      "0,6 Ω figura dos veces, Boost y MTL, con la misma ventana 15–25 W. Una sola ficha.",
+      "La vida útil citada por la marca es orientativa (50–60 ml en Boost, 20–30 ml en MTL), no una garantía"
+    ],
+    "tags": ["rdl", "0.4ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-b"],
+    "ohms": 0.4,
+    "wattMin": 25,
+    "wattMax": 35,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "b-06",
+    "slug": "geekvape-b-0-6",
+    "archiveId": "A510-COIL-B06",
+    "brandId": "geekvape",
+    "name": "B 0,6 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.b",
+    "summary": "Coil serie B de 0,6 Ω (Boost). Misma interfaz que la versión anterior: Geekvape dice que son intercambiables. No es una coil Z.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — B Series Coil",
+        "url": "https://www.geekvape.com/product/b-series-coil/"
+      }
+    ],
+    "caveats": [
+      "La página asocia la serie a cartucho Boost, Hero, Force y a tanques Z Nano 2, Z Nano 3 y Z Nano MTL. El tanque Z del kit L200 no está en esa lista.",
+      "0,6 Ω figura dos veces, Boost y MTL, con la misma ventana 15–25 W. Una sola ficha.",
+      "La vida útil citada por la marca es orientativa (50–60 ml en Boost, 20–30 ml en MTL), no una garantía"
+    ],
+    "tags": ["rdl", "0.6ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-b"],
+    "ohms": 0.6,
+    "wattMin": 15,
+    "wattMax": 25,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "b-08",
+    "slug": "geekvape-b-0-8",
+    "archiveId": "A510-COIL-B08",
+    "brandId": "geekvape",
+    "name": "B 0,8 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.b",
+    "summary": "Coil serie B de 0,8 Ω (MTL). Misma interfaz que la versión anterior: Geekvape dice que son intercambiables. No es una coil Z.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — B Series Coil",
+        "url": "https://www.geekvape.com/product/b-series-coil/"
+      }
+    ],
+    "caveats": [
+      "La página asocia la serie a cartucho Boost, Hero, Force y a tanques Z Nano 2, Z Nano 3 y Z Nano MTL. El tanque Z del kit L200 no está en esa lista.",
+      "0,6 Ω figura dos veces, Boost y MTL, con la misma ventana 15–25 W. Una sola ficha.",
+      "La vida útil citada por la marca es orientativa (50–60 ml en Boost, 20–30 ml en MTL), no una garantía"
+    ],
+    "tags": ["mtl", "0.8ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-b"],
+    "ohms": 0.8,
+    "wattMin": 12,
+    "wattMax": 16,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["MTL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "b-12",
+    "slug": "geekvape-b-1-2",
+    "archiveId": "A510-COIL-B12",
+    "brandId": "geekvape",
+    "name": "B 1,2 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.b",
+    "summary": "Coil serie B de 1,2 Ω (MTL). Misma interfaz que la versión anterior: Geekvape dice que son intercambiables. No es una coil Z.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — B Series Coil",
+        "url": "https://www.geekvape.com/product/b-series-coil/"
+      }
+    ],
+    "caveats": [
+      "La página asocia la serie a cartucho Boost, Hero, Force y a tanques Z Nano 2, Z Nano 3 y Z Nano MTL. El tanque Z del kit L200 no está en esa lista.",
+      "0,6 Ω figura dos veces, Boost y MTL, con la misma ventana 15–25 W. Una sola ficha.",
+      "La vida útil citada por la marca es orientativa (50–60 ml en Boost, 20–30 ml en MTL), no una garantía"
+    ],
+    "tags": ["mtl", "1.2ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-b"],
+    "ohms": 1.2,
+    "wattMin": 8,
+    "wattMax": 12,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["MTL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "xros-07",
+    "slug": "xros-corex-0-7",
+    "archiveId": "A510-COIL-XROS07",
+    "brandId": "vaporesso",
+    "name": "XROS 0,7 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.xros",
+    "summary": "Cápsula XROS de 0,7 Ω. La página de pods la incluye en el pack de 3 ml junto a 0,6 y 0,8. Vaporesso no publica en esa ficha un rango de vatios propio: el techo es el del dispositivo.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — XROS Pod",
+        "url": "https://www.vaporesso.com/series-product/xros-pods/xros-pod"
+      }
+    ],
+    "caveats": [
+      "Hay listados que dan el 0,7 Ω por descatalogado. La página oficial de pods aún lo muestra en el kit de 3 ml.",
+      "No se publica un rango de vatios. No se inventa uno."
+    ],
+    "tags": ["mtl", "0.7ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["xros"],
+    "ohms": 0.7,
+    "wattMin": null,
+    "wattMax": null,
+    "wireKind": "malla",
+    "wireMaterial": "COREX",
+    "build": "malla",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gtx-015-dual",
+    "slug": "vaporesso-gtx-0-15-dual",
+    "archiveId": "A510-COIL-GTX015D",
+    "brandId": "vaporesso",
+    "name": "GTX 0,15 Ω dual mesh",
+    "familyId": "tanque",
+    "subId": "tanque.gtx",
+    "summary": "GTX de doble malla a 0,15 Ω, 60–75 W. Misma plataforma que la malla simple: entra en un tanque o pod GTX, no en una cápsula XROS.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — GTX Coils",
+        "url": "https://www.vaporesso.com/series-product/coils/gtx-coils"
+      }
+    ],
+    "caveats": [
+      "La página agrupa la línea como GTX Dual Mesh y publica la misma ventana que la malla simple de ese ohmio.",
+      "En el LUXE X solo cabe si el mínimo de la coil no pasa de 40 W."
+    ],
+    "tags": ["dl", "0.15ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gtx"],
+    "ohms": 0.15,
+    "wattMin": 60,
+    "wattMax": 75,
+    "wireKind": "doble-malla",
+    "wireMaterial": null,
+    "build": "doble-malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gtx-02-dual",
+    "slug": "vaporesso-gtx-0-2-dual",
+    "archiveId": "A510-COIL-GTX02D",
+    "brandId": "vaporesso",
+    "name": "GTX 0,2 Ω dual mesh",
+    "familyId": "tanque",
+    "subId": "tanque.gtx",
+    "summary": "GTX de doble malla a 0,2 Ω, 45–60 W. Misma plataforma que la malla simple: entra en un tanque o pod GTX, no en una cápsula XROS.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — GTX Coils",
+        "url": "https://www.vaporesso.com/series-product/coils/gtx-coils"
+      }
+    ],
+    "caveats": [
+      "La página agrupa la línea como GTX Dual Mesh y publica la misma ventana que la malla simple de ese ohmio.",
+      "En el LUXE X solo cabe si el mínimo de la coil no pasa de 40 W."
+    ],
+    "tags": ["dl", "0.2ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gtx"],
+    "ohms": 0.2,
+    "wattMin": 45,
+    "wattMax": 60,
+    "wireKind": "doble-malla",
+    "wireMaterial": null,
+    "build": "doble-malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gtx-03-dual",
+    "slug": "vaporesso-gtx-0-3-dual",
+    "archiveId": "A510-COIL-GTX03D",
+    "brandId": "vaporesso",
+    "name": "GTX 0,3 Ω dual mesh",
+    "familyId": "tanque",
+    "subId": "tanque.gtx",
+    "summary": "GTX de doble malla a 0,3 Ω, 32–45 W. Misma plataforma que la malla simple: entra en un tanque o pod GTX, no en una cápsula XROS.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — GTX Coils",
+        "url": "https://www.vaporesso.com/series-product/coils/gtx-coils"
+      }
+    ],
+    "caveats": [
+      "La página agrupa la línea como GTX Dual Mesh y publica la misma ventana que la malla simple de ese ohmio.",
+      "En el LUXE X solo cabe si el mínimo de la coil no pasa de 40 W."
+    ],
+    "tags": ["dl", "0.3ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gtx"],
+    "ohms": 0.3,
+    "wattMin": 32,
+    "wattMax": 45,
+    "wireKind": "doble-malla",
+    "wireMaterial": null,
+    "build": "doble-malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gti-015",
+    "slug": "vaporesso-gti-0-15",
+    "archiveId": "A510-COIL-GTI015",
+    "brandId": "vaporesso",
+    "name": "GTi 0,15 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gti",
+    "summary": "Coil GTi 0,15 Ω, 75–90 W. Va en tanques iTank / GTi, no en un pod XROS ni en una GTX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — GTi Coils",
+        "url": "https://www.vaporesso.com/series-product/coils/gti-coils"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "La página actual destaca 0,15, 0,2 y 0,4 Ω. Las variantes dual y la de 0,5 Ω siguen en el render de producto con su ventana grabada."
+    ],
+    "tags": ["dl", "0.15ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gti"],
+    "ohms": 0.15,
+    "wattMin": 75,
+    "wattMax": 90,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gti-02",
+    "slug": "vaporesso-gti-0-2",
+    "archiveId": "A510-COIL-GTI02",
+    "brandId": "vaporesso",
+    "name": "GTi 0,2 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gti",
+    "summary": "Coil GTi 0,2 Ω, 60–75 W. Va en tanques iTank / GTi, no en un pod XROS ni en una GTX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — GTi Coils",
+        "url": "https://www.vaporesso.com/series-product/coils/gti-coils"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "La página actual destaca 0,15, 0,2 y 0,4 Ω. Las variantes dual y la de 0,5 Ω siguen en el render de producto con su ventana grabada."
+    ],
+    "tags": ["dl", "0.2ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gti"],
+    "ohms": 0.2,
+    "wattMin": 60,
+    "wattMax": 75,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gti-02d",
+    "slug": "vaporesso-gti-0-2-dual",
+    "archiveId": "A510-COIL-GTI02D",
+    "brandId": "vaporesso",
+    "name": "GTi 0,2 Ω dual mesh",
+    "familyId": "tanque",
+    "subId": "tanque.gti",
+    "summary": "Coil GTi 0,2 Ω dual mesh, 60–75 W. Va en tanques iTank / GTi, no en un pod XROS ni en una GTX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — GTi Coils",
+        "url": "https://www.vaporesso.com/series-product/coils/gti-coils"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "La página actual destaca 0,15, 0,2 y 0,4 Ω. Las variantes dual y la de 0,5 Ω siguen en el render de producto con su ventana grabada."
+    ],
+    "tags": ["dl", "0.2ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gti"],
+    "ohms": 0.2,
+    "wattMin": 60,
+    "wattMax": 75,
+    "wireKind": "doble-malla",
+    "wireMaterial": null,
+    "build": "doble-malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gti-04",
+    "slug": "vaporesso-gti-0-4",
+    "archiveId": "A510-COIL-GTI04",
+    "brandId": "vaporesso",
+    "name": "GTi 0,4 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gti",
+    "summary": "Coil GTi 0,4 Ω, 50–60 W. Va en tanques iTank / GTi, no en un pod XROS ni en una GTX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — GTi Coils",
+        "url": "https://www.vaporesso.com/series-product/coils/gti-coils"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "La página actual destaca 0,15, 0,2 y 0,4 Ω. Las variantes dual y la de 0,5 Ω siguen en el render de producto con su ventana grabada."
+    ],
+    "tags": ["rdl", "0.4ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gti"],
+    "ohms": 0.4,
+    "wattMin": 50,
+    "wattMax": 60,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gti-04d",
+    "slug": "vaporesso-gti-0-4-dual",
+    "archiveId": "A510-COIL-GTI04D",
+    "brandId": "vaporesso",
+    "name": "GTi 0,4 Ω dual mesh",
+    "familyId": "tanque",
+    "subId": "tanque.gti",
+    "summary": "Coil GTi 0,4 Ω dual mesh, 50–60 W. Va en tanques iTank / GTi, no en un pod XROS ni en una GTX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — GTi Coils",
+        "url": "https://www.vaporesso.com/series-product/coils/gti-coils"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "La página actual destaca 0,15, 0,2 y 0,4 Ω. Las variantes dual y la de 0,5 Ω siguen en el render de producto con su ventana grabada."
+    ],
+    "tags": ["rdl", "0.4ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gti"],
+    "ohms": 0.4,
+    "wattMin": 50,
+    "wattMax": 60,
+    "wireKind": "doble-malla",
+    "wireMaterial": null,
+    "build": "doble-malla",
+    "draws": ["RDL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gti-05",
+    "slug": "vaporesso-gti-0-5",
+    "archiveId": "A510-COIL-GTI05",
+    "brandId": "vaporesso",
+    "name": "GTi 0,5 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gti",
+    "summary": "Coil GTi 0,5 Ω, 30–40 W. Va en tanques iTank / GTi, no en un pod XROS ni en una GTX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — GTi Coils",
+        "url": "https://www.vaporesso.com/series-product/coils/gti-coils"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "La página actual destaca 0,15, 0,2 y 0,4 Ω. Las variantes dual y la de 0,5 Ω siguen en el render de producto con su ventana grabada."
+    ],
+    "tags": ["rdl", "0.5ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gti"],
+    "ohms": 0.5,
+    "wattMin": 30,
+    "wattMax": 40,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gtr-015",
+    "slug": "vaporesso-gtr-0-15",
+    "archiveId": "A510-COIL-GTR015",
+    "brandId": "vaporesso",
+    "name": "GTR 0,15 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gtr",
+    "summary": "GTR de malla a 0,15 Ω, grabada a 60–80 W. No es una GTX ni una GTi: el cuerpo y la junta son los de la serie GTR.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — plataforma de coils",
+        "url": "https://www.vaporesso.com/series-product/platform"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "No entra en un pod GTX ni en un XROS."
+    ],
+    "tags": ["dl", "0.15ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gtr"],
+    "ohms": 0.15,
+    "wattMin": 60,
+    "wattMax": 80,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gtr-04",
+    "slug": "vaporesso-gtr-0-4",
+    "archiveId": "A510-COIL-GTR04",
+    "brandId": "vaporesso",
+    "name": "GTR 0,4 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gtr",
+    "summary": "GTR de malla a 0,4 Ω, grabada a 40–60 W.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — plataforma de coils",
+        "url": "https://www.vaporesso.com/series-product/platform"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda."
+    ],
+    "tags": ["rdl", "0.4ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gtr"],
+    "ohms": 0.4,
+    "wattMin": 40,
+    "wattMax": 60,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gt-ccell-03",
+    "slug": "vaporesso-gt-ccell-0-3",
+    "archiveId": "A510-COIL-GT-CCELL-03",
+    "brandId": "vaporesso",
+    "name": "GT CCELL 0,3 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gt",
+    "summary": "Cerámica CCELL a 0,3 Ω, grabada a 35–40 W. Rosca de la familia GT, para tanques NRG, no para GTX.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — render oficial de la serie GT",
+        "url": "https://www.vaporesso.com/series-product/platform"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "La familia GT no es intercambiable con GTX, GTi ni XROS. El cruce 510 solo dice que el mod puede alimentarla si el tanque es el correcto."
+    ],
+    "tags": ["dl", "0.3ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gt"],
+    "ohms": 0.3,
+    "wattMin": 35,
+    "wattMax": 40,
+    "wireKind": null,
+    "wireMaterial": "CCELL",
+    "build": null,
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gt-ccell-05",
+    "slug": "vaporesso-gt-ccell-0-5",
+    "archiveId": "A510-COIL-GT-CCELL-05",
+    "brandId": "vaporesso",
+    "name": "GT CCELL SS 0,5 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gt",
+    "summary": "CCELL de acero a 0,5 Ω, grabada a 25–35 W.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — render oficial de la serie GT",
+        "url": "https://www.vaporesso.com/series-product/platform"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "La familia GT no es intercambiable con GTX, GTi ni XROS. El cruce 510 solo dice que el mod puede alimentarla si el tanque es el correcto."
+    ],
+    "tags": ["rdl", "0.5ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gt"],
+    "ohms": 0.5,
+    "wattMin": 25,
+    "wattMax": 35,
+    "wireKind": null,
+    "wireMaterial": "CCELL SS",
+    "build": null,
+    "draws": ["RDL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gt-mesh-018",
+    "slug": "vaporesso-gt-mesh-0-18",
+    "archiveId": "A510-COIL-GT-MESH-018",
+    "brandId": "vaporesso",
+    "name": "GT Mesh 0,18 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gt",
+    "summary": "GT Mesh 0,18 Ω. El grabado da 50–85 W y marca 65–80 W como punto dulce.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — render oficial de la serie GT",
+        "url": "https://www.vaporesso.com/series-product/platform"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "La familia GT no es intercambiable con GTX, GTi ni XROS. El cruce 510 solo dice que el mod puede alimentarla si el tanque es el correcto."
+    ],
+    "tags": ["dl", "0.18ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gt"],
+    "ohms": 0.18,
+    "wattMin": 50,
+    "wattMax": 85,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gt-gt2-04",
+    "slug": "vaporesso-gt2-0-4",
+    "archiveId": "A510-COIL-GT-GT2-04",
+    "brandId": "vaporesso",
+    "name": "GT2 0,4 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gt",
+    "summary": "GT2 de 0,4 Ω. El grabado da 40–80 W y marca 55–65 W como punto dulce.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — render oficial de la serie GT",
+        "url": "https://www.vaporesso.com/series-product/platform"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "La familia GT no es intercambiable con GTX, GTi ni XROS. El cruce 510 solo dice que el mod puede alimentarla si el tanque es el correcto."
+    ],
+    "tags": ["dl", "0.4ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gt"],
+    "ohms": 0.4,
+    "wattMin": 40,
+    "wattMax": 80,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gt-gt4-015",
+    "slug": "vaporesso-gt4-0-15",
+    "archiveId": "A510-COIL-GT-GT4-015",
+    "brandId": "vaporesso",
+    "name": "GT4 0,15 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gt",
+    "summary": "GT4 de 0,15 Ω. El grabado da 30–70 W y marca 45–60 W como punto dulce.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — render oficial de la serie GT",
+        "url": "https://www.vaporesso.com/series-product/platform"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "La familia GT no es intercambiable con GTX, GTi ni XROS. El cruce 510 solo dice que el mod puede alimentarla si el tanque es el correcto."
+    ],
+    "tags": ["dl", "0.15ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gt"],
+    "ohms": 0.15,
+    "wattMin": 30,
+    "wattMax": 70,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gt-gt6-02",
+    "slug": "vaporesso-gt6-0-2",
+    "archiveId": "A510-COIL-GT-GT6-02",
+    "brandId": "vaporesso",
+    "name": "GT6 0,2 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gt",
+    "summary": "GT6 de 0,2 Ω. El grabado da 40–100 W y marca 70–90 W como punto dulce.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — render oficial de la serie GT",
+        "url": "https://www.vaporesso.com/series-product/platform"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "La familia GT no es intercambiable con GTX, GTi ni XROS. El cruce 510 solo dice que el mod puede alimentarla si el tanque es el correcto."
+    ],
+    "tags": ["dl", "0.2ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gt"],
+    "ohms": 0.2,
+    "wattMin": 40,
+    "wattMax": 100,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "gt-gt8-015",
+    "slug": "vaporesso-gt8-0-15",
+    "archiveId": "A510-COIL-GT-GT8-015",
+    "brandId": "vaporesso",
+    "name": "GT8 0,15 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.gt",
+    "summary": "GT8 de 0,15 Ω. El grabado da 50–110 W y marca 60–80 W como punto dulce.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — render oficial de la serie GT",
+        "url": "https://www.vaporesso.com/series-product/platform"
+      }
+    ],
+    "caveats": [
+      "La ventana es la grabada en el render de producto de la marca, no una estimación de tienda.",
+      "La familia GT no es intercambiable con GTX, GTi ni XROS. El cruce 510 solo dice que el mod puede alimentarla si el tanque es el correcto."
+    ],
+    "tags": ["dl", "0.15ohm", "vaporesso"],
+    "status": "referenciado",
+    "platformIds": ["gt"],
+    "ohms": 0.15,
+    "wattMin": 50,
+    "wattMax": 110,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "z-015",
+    "slug": "geekvape-z-0-15",
+    "archiveId": "A510-COIL-Z015",
+    "brandId": "geekvape",
+    "name": "Z 0,15 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.z",
+    "summary": "Z 0,15 Ω, 80–90 W, en el PDF de especificación de Geekvape. El render graba esos vatios y KA1.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": [
+      "En ese PDF la fila de modelos compatibles de la Z 0,15 queda en blanco. La 0,2 y la 0,4 sí nombran el tanque Z y el kit L200."
+    ],
+    "tags": ["dl", "0.15ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-z"],
+    "ohms": 0.15,
+    "wattMin": 80,
+    "wattMax": 90,
+    "wireKind": "malla",
+    "wireMaterial": "KA1",
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "z-015-xm",
+    "slug": "geekvape-z-0-15-xm",
+    "archiveId": "A510-COIL-Z015XM",
+    "brandId": "geekvape",
+    "name": "Z 0,15 Ω XM",
+    "familyId": "tanque",
+    "subId": "tanque.z",
+    "summary": "Z XM de 0,15 Ω, 70–85 W. El PDF la asocia al tanque Z Subohm SE, al T200 y al Aegis Legend 3.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": [
+      "El PDF no nombra el kit L200 en esta fila. Comparte interfaz Z, pero no se da por hecho el tanque del Legend 2."
+    ],
+    "tags": ["dl", "0.15ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-z"],
+    "ohms": 0.15,
+    "wattMin": 70,
+    "wattMax": 85,
+    "wireKind": "malla",
+    "wireMaterial": "KA1",
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "z-04-xm",
+    "slug": "geekvape-z-0-4-xm",
+    "archiveId": "A510-COIL-Z04XM",
+    "brandId": "geekvape",
+    "name": "Z 0,4 Ω XM",
+    "familyId": "tanque",
+    "subId": "tanque.z",
+    "summary": "Z XM de 0,4 Ω. La ventana usada es 50–60 W, la misma que la Z 0,4 de la tabla y la que repiten fichas de la variante XM.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": [
+      "El PDF consultado no tiene una fila propia Z0,4 XM. El render de esta ficha recorta el grabado. 50–60 W es la ventana de la Z 0,4, no una medición nueva."
+    ],
+    "tags": ["dl", "0.4ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-z"],
+    "ohms": 0.4,
+    "wattMin": 50,
+    "wattMax": 60,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "p-015",
+    "slug": "geekvape-p-0-15",
+    "archiveId": "A510-COIL-P015",
+    "brandId": "geekvape",
+    "name": "P 0,15 Ω XM",
+    "familyId": "tanque",
+    "subId": "tanque.p",
+    "summary": "P XM de 0,15 Ω, 70–85 W. El PDF la cita para el kit Z100 DNA y el B100. No es una coil Z: no va en el tanque del L200.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["La serie P empuja en su cápsula. Un 510 del mod no la sujeta."],
+    "tags": ["dl", "0.15ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-p"],
+    "ohms": 0.15,
+    "wattMin": 70,
+    "wattMax": 85,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "p-02",
+    "slug": "geekvape-p-0-2",
+    "archiveId": "A510-COIL-P02",
+    "brandId": "geekvape",
+    "name": "P 0,2 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.p",
+    "summary": "P 0,2 Ω, 60–70 W. El PDF nombra XP77, Aegis Boost Pro y B21700. No es una coil Z: no va en el tanque del L200.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["La serie P empuja en su cápsula. Un 510 del mod no la sujeta."],
+    "tags": ["dl", "0.2ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-p"],
+    "ohms": 0.2,
+    "wattMin": 60,
+    "wattMax": 70,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "p-04",
+    "slug": "geekvape-p-0-4",
+    "archiveId": "A510-COIL-P04",
+    "brandId": "geekvape",
+    "name": "P 0,4 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.p",
+    "summary": "P 0,4 Ω, 50–60 W. No es una coil Z: no va en el tanque del L200.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["La serie P empuja en su cápsula. Un 510 del mod no la sujeta."],
+    "tags": ["dl", "0.4ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-p"],
+    "ohms": 0.4,
+    "wattMin": 50,
+    "wattMax": 60,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "p-05",
+    "slug": "geekvape-p-0-5",
+    "archiveId": "A510-COIL-P05",
+    "brandId": "geekvape",
+    "name": "P 0,5 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.p",
+    "summary": "P 0,5 Ω, 40–50 W. El PDF la asocia al Obelisk 60. No es una coil Z: no va en el tanque del L200.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["La serie P empuja en su cápsula. Un 510 del mod no la sujeta."],
+    "tags": ["rdl", "0.5ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-p"],
+    "ohms": 0.5,
+    "wattMin": 40,
+    "wattMax": 50,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "q-04",
+    "slug": "geekvape-q-0-4",
+    "archiveId": "A510-COIL-Q04",
+    "brandId": "geekvape",
+    "name": "Q 0,4 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.q",
+    "summary": "Cartucho Q de 0,4 Ω. El PDF de Geekvape lista 0,6, 0,8 y 1,2 Ω y no esta referencia: no se le asigna un vatio.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["La cápsula Q no entra en un pod Z, B, P ni en un XROS."],
+    "tags": ["rdl", "0.4ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-q"],
+    "ohms": 0.4,
+    "wattMin": null,
+    "wattMax": null,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "capsula",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "q-06",
+    "slug": "geekvape-q-0-6",
+    "archiveId": "A510-COIL-Q06",
+    "brandId": "geekvape",
+    "name": "Q 0,6 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.q",
+    "summary": "Cartucho Q de 0,6 Ω, 18–25 W. El PDF lo asocia a Sonder Q, Aegis Q, Wenax Q y Digi Q.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["La cápsula Q no entra en un pod Z, B, P ni en un XROS."],
+    "tags": ["rdl", "0.6ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-q"],
+    "ohms": 0.6,
+    "wattMin": 18,
+    "wattMax": 25,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "capsula",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "q-08",
+    "slug": "geekvape-q-0-8",
+    "archiveId": "A510-COIL-Q08",
+    "brandId": "geekvape",
+    "name": "Q 0,8 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.q",
+    "summary": "Cartucho Q de 0,8 Ω, 12–18 W.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["La cápsula Q no entra en un pod Z, B, P ni en un XROS."],
+    "tags": ["rdl", "0.8ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-q"],
+    "ohms": 0.8,
+    "wattMin": 12,
+    "wattMax": 18,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "capsula",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "q-12",
+    "slug": "geekvape-q-1-2",
+    "archiveId": "A510-COIL-Q12",
+    "brandId": "geekvape",
+    "name": "Q 1,2 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.q",
+    "summary": "Cartucho Q de 1,2 Ω, 8–12 W.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["La cápsula Q no entra en un pod Z, B, P ni en un XROS."],
+    "tags": ["mtl", "1.2ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-q"],
+    "ohms": 1.2,
+    "wattMin": 8,
+    "wattMax": 12,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "capsula",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "u-07",
+    "slug": "geekvape-u-0-7",
+    "archiveId": "A510-COIL-U07",
+    "brandId": "geekvape",
+    "name": "U 0,7 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.u",
+    "summary": "Cartucho U de 0,7 Ω, 16–19 W. El PDF lo asocia a Sonder U, Aegis U, Obelisk U, Wenax U y Digi U.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": [
+      "El render oficial de la cápsula no graba el ohmio. La misma foto sirve para 0,7 y 1,1 Ω."
+    ],
+    "tags": ["rdl", "0.7ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-u"],
+    "ohms": 0.7,
+    "wattMin": 16,
+    "wattMax": 19,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "capsula",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "u-11",
+    "slug": "geekvape-u-1-1",
+    "archiveId": "A510-COIL-U11",
+    "brandId": "geekvape",
+    "name": "U 1,1 Ω",
+    "familyId": "capsula",
+    "subId": "capsula.u",
+    "summary": "Cartucho U de 1,1 Ω, 9–12 W, misma serie que el de 0,7 Ω.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["El render no distingue el ohmio en la carcasa."],
+    "tags": ["mtl", "1.1ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-u"],
+    "ohms": 1.1,
+    "wattMin": 9,
+    "wattMax": 12,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "capsula",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "m-014",
+    "slug": "geekvape-m-0-14",
+    "archiveId": "A510-COIL-M014",
+    "brandId": "geekvape",
+    "name": "M 0,14 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.m",
+    "summary": "M 0,14 Ω, 60–80 W. El PDF la da para el tanque Z Max y el L200 Classic, no para el tanque Z del Legend 2.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": [
+      "El L200 de esta ficha trae tanque Z, no Z Max. Una M en ese kit es cruce eléctrico del mod, no del tanque incluido."
+    ],
+    "tags": ["dl", "0.14ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-m"],
+    "ohms": 0.14,
+    "wattMin": 60,
+    "wattMax": 80,
+    "wireKind": "malla",
+    "wireMaterial": "KA1",
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "m-015",
+    "slug": "geekvape-m-0-15",
+    "archiveId": "A510-COIL-M015",
+    "brandId": "geekvape",
+    "name": "M 0,15 Ω Quadra",
+    "familyId": "tanque",
+    "subId": "tanque.m",
+    "summary": "M 0,15 Ω Quadra, 85–100 W. El render graba KA1 mesh y esa ventana.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": [
+      "El L200 de esta ficha trae tanque Z, no Z Max. Una M en ese kit es cruce eléctrico del mod, no del tanque incluido."
+    ],
+    "tags": ["dl", "0.15ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-m"],
+    "ohms": 0.15,
+    "wattMin": 85,
+    "wattMax": 100,
+    "wireKind": "malla",
+    "wireMaterial": "KA1",
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "m-02",
+    "slug": "geekvape-m-0-2",
+    "archiveId": "A510-COIL-M02",
+    "brandId": "geekvape",
+    "name": "M 0,2 Ω triple",
+    "familyId": "tanque",
+    "subId": "tanque.m",
+    "summary": "M 0,2 Ω de triple malla, 70–85 W.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": [
+      "El L200 de esta ficha trae tanque Z, no Z Max. Una M en ese kit es cruce eléctrico del mod, no del tanque incluido."
+    ],
+    "tags": ["dl", "0.2ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-m"],
+    "ohms": 0.2,
+    "wattMin": 70,
+    "wattMax": 85,
+    "wireKind": "malla",
+    "wireMaterial": "KA1",
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "m-03",
+    "slug": "geekvape-m-0-3",
+    "archiveId": "A510-COIL-M03",
+    "brandId": "geekvape",
+    "name": "M 0,3 Ω dual",
+    "familyId": "tanque",
+    "subId": "tanque.m",
+    "summary": "M 0,3 Ω de doble malla, 55–65 W.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": [
+      "El L200 de esta ficha trae tanque Z, no Z Max. Una M en ese kit es cruce eléctrico del mod, no del tanque incluido."
+    ],
+    "tags": ["dl", "0.3ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-m"],
+    "ohms": 0.3,
+    "wattMin": 55,
+    "wattMax": 65,
+    "wireKind": "malla",
+    "wireMaterial": "KA1",
+    "build": "doble-malla",
+    "draws": ["DL"],
+    "connector": "510",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "g-06",
+    "slug": "geekvape-g-0-6",
+    "archiveId": "A510-COIL-G06",
+    "brandId": "geekvape",
+    "name": "G 0,6 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.g",
+    "summary": "G 0,6 Ω, 13–18 W en el PDF. Hay listados a 12–18 W. No es una coil Z ni B.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["Tres referencias comparten 1,2 Ω con ventanas distintas. No se mezclan."],
+    "tags": ["rdl", "0.6ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-g"],
+    "ohms": 0.6,
+    "wattMin": 13,
+    "wattMax": 18,
+    "wireKind": "alambre",
+    "wireMaterial": "Kanthal",
+    "build": "capsula",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "g-08",
+    "slug": "geekvape-g-0-8",
+    "archiveId": "A510-COIL-G08",
+    "brandId": "geekvape",
+    "name": "G 0,8 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.g",
+    "summary": "G 0,8 Ω, 12–15 W. El render graba esa ventana. No es una coil Z ni B.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["Tres referencias comparten 1,2 Ω con ventanas distintas. No se mezclan."],
+    "tags": ["mtl", "0.8ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-g"],
+    "ohms": 0.8,
+    "wattMin": 12,
+    "wattMax": 15,
+    "wireKind": "alambre",
+    "wireMaterial": "Kanthal",
+    "build": "capsula",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "g-10",
+    "slug": "geekvape-g-1-0",
+    "archiveId": "A510-COIL-G10",
+    "brandId": "geekvape",
+    "name": "G 1,0 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.g",
+    "summary": "G 1,0 Ω, 10–12 W. No es una coil Z ni B.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["Tres referencias comparten 1,2 Ω con ventanas distintas. No se mezclan."],
+    "tags": ["mtl", "1ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-g"],
+    "ohms": 1,
+    "wattMin": 10,
+    "wattMax": 12,
+    "wireKind": "alambre",
+    "wireMaterial": "Kanthal",
+    "build": "capsula",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "g-12",
+    "slug": "geekvape-g-1-2",
+    "archiveId": "A510-COIL-G12",
+    "brandId": "geekvape",
+    "name": "G 1,2 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.g",
+    "summary": "G 1,2 Ω, 9,5–11,5 W. El PDF la asocia al Wenax Stylus. No es una coil Z ni B.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["Tres referencias comparten 1,2 Ω con ventanas distintas. No se mezclan."],
+    "tags": ["mtl", "1.2ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-g"],
+    "ohms": 1.2,
+    "wattMin": 9.5,
+    "wattMax": 11.5,
+    "wireKind": "alambre",
+    "wireMaterial": "Kanthal",
+    "build": "capsula",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "g-12m",
+    "slug": "geekvape-g-1-2-m",
+    "archiveId": "A510-COIL-G12M",
+    "brandId": "geekvape",
+    "name": "G 1,2 Ω M",
+    "familyId": "tanque",
+    "subId": "tanque.g",
+    "summary": "G 1,2 M, 10–12 W. El PDF la separa de la 1,2 y de la 1,2 S. No es una coil Z ni B.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["Tres referencias comparten 1,2 Ω con ventanas distintas. No se mezclan."],
+    "tags": ["mtl", "1.2ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-g"],
+    "ohms": 1.2,
+    "wattMin": 10,
+    "wattMax": 12,
+    "wireKind": "alambre",
+    "wireMaterial": "Kanthal",
+    "build": "capsula",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "g-12s",
+    "slug": "geekvape-g-1-2-s",
+    "archiveId": "A510-COIL-G12S",
+    "brandId": "geekvape",
+    "name": "G 1,2 Ω S",
+    "familyId": "tanque",
+    "subId": "tanque.g",
+    "summary": "G 1,2 S, 8–12 W. El render graba 1,2 Ω y 8–12 W. No es una coil Z ni B.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["Tres referencias comparten 1,2 Ω con ventanas distintas. No se mezclan."],
+    "tags": ["mtl", "1.2ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-g"],
+    "ohms": 1.2,
+    "wattMin": 8,
+    "wattMax": 12,
+    "wireKind": "alambre",
+    "wireMaterial": "Kanthal",
+    "build": "capsula",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "g-18",
+    "slug": "geekvape-g-1-8",
+    "archiveId": "A510-COIL-G18",
+    "brandId": "geekvape",
+    "name": "G 1,8 Ω",
+    "familyId": "tanque",
+    "subId": "tanque.g",
+    "summary": "G 1,8 Ω, 7–9 W. El PDF la asocia al kit G18. No es una coil Z ni B.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Geekvape — PDF de coils y cartuchos",
+        "url": "https://cdn.shopify.com/s/files/1/1726/8617/files/Geekvape_Coils_Cartridges_specification.pdf?v=1716416025"
+      }
+    ],
+    "caveats": ["Tres referencias comparten 1,2 Ω con ventanas distintas. No se mezclan."],
+    "tags": ["mtl", "1.8ohm", "geekvape"],
+    "status": "referenciado",
+    "platformIds": ["geekvape-g"],
+    "ohms": 1.8,
+    "wattMin": 7,
+    "wattMax": 9,
+    "wireKind": "alambre",
+    "wireMaterial": "Kanthal",
+    "build": "capsula",
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-tw15",
+    "slug": "voopoo-pnp-tw15",
+    "archiveId": "A510-COIL-PNP-TW15",
+    "brandId": "voopoo",
+    "name": "PnP-TW15",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "TW15 de 0,15 Ω, 55–70 W, malla de pulmón. Misma plataforma PnP que el pod del Drag X. Encaja a presión en el pod PnP. No se enrosca al mod.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://www.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "La página publica a veces dos ventanas para una misma familia. Esta ficha usa el bloque que acompaña al nombre en la plataforma.",
+      "La foto sale del sprite oficial de esa plataforma, recortado y ampliado. Es el producto entero, no un detalle."
+    ],
+    "tags": ["dl", "0.15ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.15,
+    "wattMin": 55,
+    "wattMax": 70,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-tw20",
+    "slug": "voopoo-pnp-tw20",
+    "archiveId": "A510-COIL-PNP-TW20",
+    "brandId": "voopoo",
+    "name": "PnP-TW20",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "TW20 de 0,2 Ω, 40–55 W. Encaja a presión en el pod PnP. No se enrosca al mod.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://www.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "La página publica a veces dos ventanas para una misma familia. Esta ficha usa el bloque que acompaña al nombre en la plataforma.",
+      "La foto sale del sprite oficial de esa plataforma, recortado y ampliado. Es el producto entero, no un detalle."
+    ],
+    "tags": ["dl", "0.2ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.2,
+    "wattMin": 40,
+    "wattMax": 55,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["DL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-tw30",
+    "slug": "voopoo-pnp-tw30",
+    "archiveId": "A510-COIL-PNP-TW30",
+    "brandId": "voopoo",
+    "name": "PnP-TW30",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "TW30 de 0,3 Ω, 28–36 W. Encaja a presión en el pod PnP. No se enrosca al mod.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://www.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "La página publica a veces dos ventanas para una misma familia. Esta ficha usa el bloque que acompaña al nombre en la plataforma.",
+      "La foto sale del sprite oficial de esa plataforma, recortado y ampliado. Es el producto entero, no un detalle."
+    ],
+    "tags": ["rdl", "0.3ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.3,
+    "wattMin": 28,
+    "wattMax": 36,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-dw60",
+    "slug": "voopoo-pnp-dw60",
+    "archiveId": "A510-COIL-PNP-DW60",
+    "brandId": "voopoo",
+    "name": "PnP-DW60",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "DW60 de 0,6 Ω, 18–23 W. Encaja a presión en el pod PnP. No se enrosca al mod.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://www.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "La página publica a veces dos ventanas para una misma familia. Esta ficha usa el bloque que acompaña al nombre en la plataforma.",
+      "La foto sale del sprite oficial de esa plataforma, recortado y ampliado. Es el producto entero, no un detalle."
+    ],
+    "tags": ["rdl", "0.6ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.6,
+    "wattMin": 18,
+    "wattMax": 23,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-dw80",
+    "slug": "voopoo-pnp-dw80",
+    "archiveId": "A510-COIL-PNP-DW80",
+    "brandId": "voopoo",
+    "name": "PnP-DW80",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "DW80 de 0,8 Ω, 12–16 W, coil regular de MTL. Encaja a presión en el pod PnP. No se enrosca al mod.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://www.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "La página publica a veces dos ventanas para una misma familia. Esta ficha usa el bloque que acompaña al nombre en la plataforma.",
+      "La foto sale del sprite oficial de esa plataforma, recortado y ampliado. Es el producto entero, no un detalle."
+    ],
+    "tags": ["mtl", "0.8ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.8,
+    "wattMin": 12,
+    "wattMax": 16,
+    "wireKind": "alambre",
+    "wireMaterial": null,
+    "build": null,
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-r1",
+    "slug": "voopoo-pnp-r1",
+    "archiveId": "A510-COIL-PNP-R1",
+    "brandId": "voopoo",
+    "name": "PnP-R1",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "R1 de 0,8 Ω, 12–18 W. El render oficial graba 0,8 Ω y 12–18 W. Encaja a presión en el pod PnP. No se enrosca al mod.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://www.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "La página publica a veces dos ventanas para una misma familia. Esta ficha usa el bloque que acompaña al nombre en la plataforma.",
+      "La foto sale del sprite oficial de esa plataforma, recortado y ampliado. Es el producto entero, no un detalle."
+    ],
+    "tags": ["mtl", "0.8ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.8,
+    "wattMin": 12,
+    "wattMax": 18,
+    "wireKind": "alambre",
+    "wireMaterial": null,
+    "build": null,
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-r2",
+    "slug": "voopoo-pnp-r2",
+    "archiveId": "A510-COIL-PNP-R2",
+    "brandId": "voopoo",
+    "name": "PnP-R2",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "R2 de 1,0 Ω, 10–15 W, coil regular. Encaja a presión en el pod PnP. No se enrosca al mod.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://www.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "La página publica a veces dos ventanas para una misma familia. Esta ficha usa el bloque que acompaña al nombre en la plataforma.",
+      "La foto sale del sprite oficial de esa plataforma, recortado y ampliado. Es el producto entero, no un detalle."
+    ],
+    "tags": ["mtl", "1ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 1,
+    "wattMin": 10,
+    "wattMax": 15,
+    "wireKind": "alambre",
+    "wireMaterial": null,
+    "build": null,
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-m2",
+    "slug": "voopoo-pnp-m2",
+    "archiveId": "A510-COIL-PNP-M2",
+    "brandId": "voopoo",
+    "name": "PnP-M2",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "M2 de 0,6 Ω, 20–28 W, malla simple. Encaja a presión en el pod PnP. No se enrosca al mod.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://www.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "La página publica a veces dos ventanas para una misma familia. Esta ficha usa el bloque que acompaña al nombre en la plataforma.",
+      "La foto sale del sprite oficial de esa plataforma, recortado y ampliado. Es el producto entero, no un detalle."
+    ],
+    "tags": ["rdl", "0.6ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 0.6,
+    "wattMin": 20,
+    "wattMax": 28,
+    "wireKind": "malla",
+    "wireMaterial": null,
+    "build": "malla",
+    "draws": ["RDL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  },
+  {
+    "domain": "coil",
+    "id": "pnp-vm2",
+    "slug": "voopoo-pnp-vm2",
+    "archiveId": "A510-COIL-PNP-VM2",
+    "brandId": "voopoo",
+    "name": "PnP-VM2",
+    "familyId": "tanque",
+    "subId": "tanque.pnp",
+    "summary": "VM2 de 1,2 Ω, 9–12 W, coil regular. No es la VM1 ni la TR1. Encaja a presión en el pod PnP. No se enrosca al mod.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — plataforma PnP",
+        "url": "https://www.voopoo.com/pnpplatform.html"
+      }
+    ],
+    "caveats": [
+      "La página publica a veces dos ventanas para una misma familia. Esta ficha usa el bloque que acompaña al nombre en la plataforma.",
+      "La foto sale del sprite oficial de esa plataforma, recortado y ampliado. Es el producto entero, no un detalle."
+    ],
+    "tags": ["mtl", "1.2ohm", "voopoo"],
+    "status": "referenciado",
+    "platformIds": ["pnp"],
+    "ohms": 1.2,
+    "wattMin": 9,
+    "wattMax": 12,
+    "wireKind": "alambre",
+    "wireMaterial": null,
+    "build": null,
+    "draws": ["MTL"],
+    "connector": "propietario",
+    "refillable": true,
+    "packCount": null
+  }
+]

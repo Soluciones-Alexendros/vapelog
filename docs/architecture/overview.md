@@ -9,13 +9,13 @@
 ## Runtime
 
 TanStack Start monta un servidor Vite SSR. Las rutas en `src/routes/` cargan
-componentes que leen el catálogo tipado desde `src/data/`. No hay ORM ni API
-REST propia: la «fuente de verdad» del producto es el TypeScript del catálogo
-más las fotos en `public/catalog/`.
+componentes que leen el catálogo desde `src/data/catalog.ts`, que a su vez
+carga `src/data/records/*.json`. No hay ORM ni API REST propia: la fuente de
+verdad del producto es ese JSON más las fotos en `public/catalog/`.
 
 ## Datos
 
-- `catalog.ts` — ítems por dominio.
+- `records/*.json` — fuente de verdad del catálogo; `catalog.ts` los carga.
 - `spec-def.ts` / `specs.ts` — plantilla de ficha y filas comparables.
 - `logic.ts` — cruce dispositivo↔coil y recomendaciones de líquido.
 - `search.ts` — búsqueda por característica.

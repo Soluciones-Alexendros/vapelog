@@ -1,6 +1,6 @@
 /**
  * Contrato de captación e integración. Un lote JSON se valida contra
- * SCHEMA_VERSION; no se escribe el catálogo TypeScript desde aquí.
+ * SCHEMA_VERSION; no se escribe el JSON del catálogo desde aquí.
  */
 import {
   brands,
@@ -11,6 +11,7 @@ import {
   parts,
   platforms,
   taxa,
+  withdrawnRecords,
 } from "./catalog.ts";
 import type { FieldEvidence } from "./evidence.ts";
 import { unpublishedPlaceholderPaths } from "./unpublished.ts";
@@ -750,6 +751,20 @@ export function integrateCapture(
     }
 
     const existing = index.byId.get(item.id);
+    const withdrawn = withdrawnRecords.find(
+      (row) =>
+        row.item.id === item.id ||
+        row.item.slug === item.slug ||
+        row.item.archiveId === item.archiveId,
+    );
+    if (withdrawn) {
+      issue(
+        issues,
+        "record_withdrawn",
+        `Ficha retirada por falta de URL de fuente: ${withdrawn.item.slug}`,
+        `${path}.item.slug`,
+      );
+    }
     if (intent === "alta") {
       if (existing) {
         issue(issues, "id_exists", `El id ya está en catálogo: ${item.id}`, `${path}.item.id`);

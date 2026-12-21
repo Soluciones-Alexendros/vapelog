@@ -4,24 +4,26 @@
 
 - **Objetivos:** Contrato operativo para dar de alta, actualizar y exportar
   fichas de dispositivos, resistencias, líquidos y componentes.
-- **Estructura:** Inventario → identificadores → huecos → lote → CLI →
-  decisiones abiertas.
-- **Contenido a integrar según contexto:** Tipos en `src/data/types.ts`;
+- **Estructura:** Inventario → identificadores → huecos → evidencia → lote
+  → CLI.
+- **Contenido a integrar según contexto:** JSON en `src/data/records/`;
   validación en `src/data/validate-catalog.ts` y `src/data/capture.ts`;
   [ADR-0019](../architecture/decisions/ADR-0019-captura-catalogo.md).
 
 ## Inventario publicado
 
-Fuente de verdad de runtime: TypeScript en `src/data/`. Recuento en
-`CATALOG_REVISION` `2026-10-17.entidades-fisicas` / `SCHEMA_VERSION` `1.4.0`:
+Fuente de verdad: JSON en `src/data/records/`. `catalog.ts` carga esos
+ficheros. Recuento en `CATALOG_REVISION`
+`2026-12-21.json-retirada-sin-fuente` / `SCHEMA_VERSION` `1.5.0`:
 
-| Conjunto                       | Cantidad     | Archivos                                 |
-| ------------------------------ | ------------ | ---------------------------------------- |
-| Dispositivos                   | 30           | `catalog.ts`, `expansion.ts`             |
-| Resistencias                   | 86           | `catalog.ts`, `heads.ts`, `expansion.ts` |
-| Líquidos                       | 327          | `catalog.ts`, `liquids-*.ts`             |
-| Componentes                    | 6            | `expansion.ts`                           |
-| Marcas / plataformas / taxones | 15 / 24 / 76 | `catalog.ts`, `expansion.ts`, `heads.ts` |
+| Conjunto     | Cantidad                                 | Archivo                     |
+| ------------ | ---------------------------------------- | --------------------------- |
+| Dispositivos | 30                                       | `records/devices.json`      |
+| Resistencias | 86                                       | `records/coils.json`        |
+| Líquidos     | 321                                      | `records/liquids.json`      |
+| Componentes  | 5                                        | `records/parts.json`        |
+| Retiradas    | 7                                        | `records/withdrawn.json`    |
+| Diccionarios | marcas / plataformas / taxones / géneros | `records/dictionaries.json` |
 
 Imágenes fuente: `assets/catalog/` ( tracked, no se sirven). Variantes:
 `public/catalog/` (`pnpm run images`). SQL objetivo: `public/vapelog-esquema.sql`
@@ -42,13 +44,29 @@ Imágenes fuente: `assets/catalog/` ( tracked, no se sirven). Variantes:
 Si la fuente no publica el valor, el campo queda `null`. La ficha muestra
 `Sin dato publicado`. Un lote que guarde esa frase como valor se rechaza.
 
+## Evidencia por campo
+
+En runtime cada campo con valor recibe un `FieldEvidence` derivado de la
+primera URL de la ficha. `consultedAt` solo se copia si la etiqueta ya
+dice `consultado YYYY-MM-DD`. Si falta la fecha, esa casilla es
+`Sin dato publicado`. No se inventan fechas ni se marca `verified`.
+
+## Fichas retiradas
+
+Siete fichas salieron del catálogo publicado por no tener URL:
+`dinner-lady-lemon-tart-shortfill`, `dinner-lady-lemon-tart-sales`,
+`nasty-juice-bad-blood-shortfill`, `just-juice-mango-passion-sales`,
+`ivg-blue-raspberry-sales`, `halo-tribeca`, `boquilla-rosca-510`.
+Siguen en `withdrawn.json` con `sources: []`. Un lote no puede
+republicarlas sin URL.
+
 ## Lote de captura
 
 ```json
 {
   "captureSchemaVersion": "1.0.0",
-  "catalogSchemaVersion": "1.4.0",
-  "catalogRevision": "2026-10-17.entidades-fisicas",
+  "catalogSchemaVersion": "1.5.0",
+  "catalogRevision": "2026-12-21.json-retirada-sin-fuente",
   "capturedAt": "2026-12-21T12:00:00Z",
   "operatorNote": null,
   "records": [
@@ -65,7 +83,8 @@ Si la fuente no publica el valor, el campo queda `null`. La ficha muestra
 Esquema JSON: [captura-catalogo.schema.json](../schemas/captura-catalogo.schema.json).
 
 Flujo: fuente publicada → lote JSON → `pnpm run catalog:capture` → revisión
-editorial → PR que edita los `.ts` del catálogo. El comando no escribe fichas.
+editorial → PR que edita `src/data/records/*.json`. El lote no genera
+TypeScript ni escribe el JSON.
 
 ## CLI
 
@@ -75,22 +94,6 @@ pnpm run catalog:export -- --out /tmp/vapelog-catalog.json
 pnpm run catalog:capture -- ./lote.json
 ```
 
-La exportación incluye diccionarios, registros, registro de fuentes (id
-estable por URL) y si hay foto. No añade `exportedAt` ni fechas de consulta
-inventadas.
-
-## Procedencia publicada
-
-Siete fichas no tienen URL: seis líquidos (`dinner-lady-lemon-tart-shortfill`,
-`dinner-lady-lemon-tart-sales`, `nasty-juice-bad-blood-shortfill`,
-`just-juice-mango-passion-sales`, `ivg-blue-raspberry-sales`, `halo-tribeca`)
-y el componente `boquilla-rosca-510`. El alta nueva exige fuente; esas fichas
-siguen publicadas hasta una pasada de curaduría con URL real.
-
-## Decisiones abiertas
-
-1. ¿Sustituir el prefijo `A510-` de `archiveId`?
-2. ¿Retirar o bloquear fichas publicadas sin fuente hasta citar URL?
-3. ¿Unir `FieldEvidence` a cada campo en runtime?
-4. ¿Pasar la fuente de verdad de TypeScript a JSON o a Postgres?
-5. ¿Generar el TypeScript del catálogo desde el lote, sin edición manual?
+La exportación incluye diccionarios, registros publicados, retiradas,
+registro de fuentes (id estable por URL) y si hay foto. No añade
+`exportedAt` ni fechas de consulta inventadas.

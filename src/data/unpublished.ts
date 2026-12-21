@@ -3,9 +3,8 @@
  * Esas frases no se persisten como valor de catálogo.
  */
 import { publishedText } from "./measures.ts";
-import { EMPTY } from "./specs.ts";
 
-export const UNPUBLISHED_DISPLAY = EMPTY;
+export const UNPUBLISHED_DISPLAY = "Sin dato publicado";
 
 const PLACEHOLDER =
   /^(sin dato publicado|no publicada|no publicado|n\/?a|desconocido|unknown|-|—)$/i;

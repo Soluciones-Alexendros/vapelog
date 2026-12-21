@@ -2,11 +2,12 @@
 
 ### Propósito de este documento
 
-- **Objetivos:** Fijar el contrato de lote JSON para altas y actualizaciones,
-  sin cambiar la fuente de verdad en TypeScript ni inventar datos de ficha.
+- **Objetivos:** Fijar el contrato de lote JSON, la fuente de verdad JSON,
+  la retirada de fichas sin URL y la unión de `FieldEvidence` en runtime.
 - **Estructura:** Estado → contexto → decisión → consecuencias.
-- **Contenido a integrar según contexto:** `src/data/capture.ts`,
-  `src/data/catalog-export.ts`, [guía de datos](../../guides/datos-producto.md).
+- **Contenido a integrar según contexto:** `src/data/records/`,
+  `src/data/capture.ts`, `src/data/field-evidence.ts`,
+  [guía de datos](../../guides/datos-producto.md).
 
 ## Estado
 
@@ -14,37 +15,32 @@ Aceptado (2026-12-21)
 
 ## Contexto
 
-El catálogo publicado vive en TypeScript (`src/data/`) con `SCHEMA_VERSION` y
-`CATALOG_REVISION` (ADR-0011). El SQL de `public/vapelog-esquema.sql` no es
-runtime (ADR-0014). La ingestión histórica (`docs/guides/catalog-ingestion.md`)
-documenta pasadas, no un formato de lote. `FieldEvidence` existe en
-`src/data/evidence.ts` y no está unido a las fichas. Siete fichas publicadas
-no tienen URL de fuente.
+El catálogo vivía en módulos TypeScript. Siete fichas no tenían URL de
+fuente. `FieldEvidence` existía sin unirse a las fichas. Las fechas de
+consulta no están publicadas campo a campo.
 
 ## Decisión
 
-1. **Fuente de verdad de runtime:** sigue siendo el TypeScript del catálogo.
-   Un lote de captura no se escribe solo en `catalog.ts`.
-2. **Lote:** `captureSchemaVersion` `1.0.0`, `catalogSchemaVersion` igual a
-   `SCHEMA_VERSION`, registros con `intent` `alta` | `actualizacion` e `item`
-   del dominio (`device` | `coil` | `liquid` | `part`).
-3. **Identificadores:** `id`, `slug` y `archiveId` son estables. `archiveId`
-   no es la marca Vapelog. En una actualización no se reasigna `archiveId`.
-4. **Huecos:** se almacenan como `null`. El lote rechaza marcadores como
-   «Sin dato publicado». La UI sigue mostrando esa frase.
-5. **Procedencia:** un alta exige `sources[]` con URL. Una actualización de
-   ficha ya publicada sin fuente emite aviso; no se inventa la URL.
-   `consultedAt` solo se deriva si la etiqueta ya dice `consultado YYYY-MM-DD`.
-6. **Evidencia por campo:** `fieldEvidence` es opcional en el lote. No se
-   rellena en las fichas actuales: no hay fechas de consulta publicadas para
-   cada campo.
-7. **Uso:** `exportCatalog()` serializa diccionarios, fichas, registro de
-   fuentes y presencia de foto. CLI: `pnpm run catalog:export` y
-   `pnpm run catalog:capture`.
+1. **`archiveId`:** se conserva el prefijo `A510-`. Es identificador de
+   ficha, no la marca Vapelog.
+2. **Fuente de verdad:** JSON en `src/data/records/` (`dictionaries`,
+   `devices`, `coils`, `liquids`, `parts`, `withdrawn`). `catalog.ts` solo
+   carga y tipa esos ficheros. Los `.ts` históricos de semilla no se leen
+   en runtime.
+3. **Fichas sin URL:** se retiran del catálogo publicado hasta que exista
+   una URL citada. No se inventan fuentes. Quedan en `withdrawn.json`.
+4. **`FieldEvidence`:** se une en runtime a cada campo con valor. Si la
+   etiqueta de fuente no trae `consultado YYYY-MM-DD`, `consultedAt` es
+   `null` y la fecha se muestra como `Sin dato publicado`. No se marca
+   `verified` sin fecha.
+5. **Lote de captura:** importa y exporta. No genera el TypeScript del
+   catálogo ni escribe `src/data/records/`.
+6. **Huecos de especificación:** siguen en `null`; la UI muestra
+   `Sin dato publicado`.
 
 ## Consecuencias
 
-- Las altas nuevas pasan por validación de lote + `validateCatalog`.
-- Quedan decisiones de producto fuera de este ADR: prefijo `A510-*`,
-  obligatoriedad retroactiva de fuente, evidencia por campo en runtime, y
-  migrar la fuente de verdad a JSON o SQL.
+- `SCHEMA_VERSION` `1.5.0`; `CATALOG_REVISION`
+  `2026-12-21.json-retirada-sin-fuente`.
+- El SQL objetivo sigue sin ser runtime.
+- Reponer una ficha retirada exige un lote con URL real y edición del JSON.

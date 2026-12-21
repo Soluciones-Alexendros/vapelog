@@ -1,0 +1,259 @@
+[
+  {
+    "reason": "sin-url-de-fuente",
+    "item": {
+      "domain": "liquid",
+      "id": "lemon-tart-shortfill",
+      "slug": "dinner-lady-lemon-tart-shortfill",
+      "archiveId": "A510-LIQ-LT-SHORTFILL",
+      "brandId": "dinner-lady",
+      "name": "Lemon Tart",
+      "line": "Lemon Tart",
+      "genreId": "shortfill",
+      "summary": "Shortfill 0 mg de tarta de limón, línea clásica de Dinner Lady, en el formato habitual de 50 ml.",
+      "confidence": "distribuidor",
+      "sources": [],
+      "caveats": [
+        "Nombre comercial estable en el mercado UE. Esta ficha no reproduce una etiqueta concreta.",
+        "Volumen, graduación y ratio son los habituales del formato. Hay que leer el envase del lote.",
+        "SUPUESTO NO VERIFICADO: no se adjunta aquí un número de notificación TPD ni un código UFI."
+      ],
+      "tags": ["shortfill", "postre", "limon"],
+      "status": "referenciado",
+      "flavorIds": ["postre.tarta", "frutal.citricos"],
+      "draws": ["RDL", "DL"],
+      "variations": [
+        {
+          "id": "lemon-tart-short-0",
+          "label": "0 mg/ml · 50 ml",
+          "fillVolumeMl": 50,
+          "ratioVgPct": null,
+          "ratioPgPct": null,
+          "bottle": "Shortfill con espacio para nicokit",
+          "containerCapacityMl": 60,
+          "nicotineMgPerMl": 0,
+          "tpd": "si"
+        }
+      ]
+    }
+  },
+  {
+    "reason": "sin-url-de-fuente",
+    "item": {
+      "domain": "liquid",
+      "id": "lemon-tart-sales",
+      "slug": "dinner-lady-lemon-tart-sales",
+      "archiveId": "A510-LIQ-LT-SALES",
+      "brandId": "dinner-lady",
+      "name": "Lemon Tart",
+      "line": "Lemon Tart",
+      "genreId": "sales",
+      "summary": "La misma tarta de limón en sales de 10 ml a 20 mg/ml, formato de venta TPD.",
+      "confidence": "distribuidor",
+      "sources": [],
+      "caveats": [
+        "Nombre comercial estable en el mercado UE. Esta ficha no reproduce una etiqueta concreta.",
+        "Volumen, graduación y ratio son los habituales del formato. Hay que leer el envase del lote.",
+        "SUPUESTO NO VERIFICADO: no se adjunta aquí un número de notificación TPD ni un código UFI."
+      ],
+      "tags": ["sales", "10ml", "20mg", "postre"],
+      "status": "referenciado",
+      "flavorIds": ["postre.tarta", "frutal.citricos"],
+      "draws": ["MTL", "RDL"],
+      "variations": [
+        {
+          "id": "lemon-tart-sal-20",
+          "label": "20 mg/ml · 10 ml",
+          "fillVolumeMl": 10,
+          "nicotineMgPerMl": 20,
+          "ratioVgPct": 50,
+          "ratioPgPct": 50,
+          "bottle": "10 ml listo para vapear",
+          "containerCapacityMl": 10,
+          "tpd": "si"
+        }
+      ]
+    }
+  },
+  {
+    "reason": "sin-url-de-fuente",
+    "item": {
+      "domain": "liquid",
+      "id": "bad-blood-shortfill",
+      "slug": "nasty-juice-bad-blood-shortfill",
+      "archiveId": "A510-LIQ-BB-SHORTFILL",
+      "brandId": "nasty",
+      "name": "Bad Blood",
+      "line": "Bad Blood",
+      "genreId": "shortfill",
+      "summary": "Shortfill 0 mg de frutos rojos de Nasty Juice, en el formato habitual de 50 ml.",
+      "confidence": "distribuidor",
+      "sources": [],
+      "caveats": [
+        "Nombre comercial estable en el mercado UE. Esta ficha no reproduce una etiqueta concreta.",
+        "Volumen, graduación y ratio son los habituales del formato. Hay que leer el envase del lote.",
+        "SUPUESTO NO VERIFICADO: no se adjunta aquí un número de notificación TPD ni un código UFI."
+      ],
+      "tags": ["shortfill", "frutos rojos"],
+      "status": "referenciado",
+      "flavorIds": ["frutal.bayas"],
+      "draws": ["RDL", "DL"],
+      "variations": [
+        {
+          "id": "bad-blood-0",
+          "label": "0 mg/ml · 50 ml",
+          "fillVolumeMl": 50,
+          "ratioVgPct": null,
+          "ratioPgPct": null,
+          "bottle": "Shortfill con espacio para nicokit",
+          "containerCapacityMl": 60,
+          "nicotineMgPerMl": 0,
+          "tpd": "si"
+        }
+      ]
+    }
+  },
+  {
+    "reason": "sin-url-de-fuente",
+    "item": {
+      "domain": "liquid",
+      "id": "mango-sales",
+      "slug": "just-juice-mango-passion-sales",
+      "archiveId": "A510-LIQ-JJ-SALES",
+      "brandId": "just-juice",
+      "name": "Mango & Passion Fruit",
+      "line": "Mango & Passion Fruit",
+      "genreId": "sales",
+      "summary": "Sales de mango y fruta de la pasión en 10 ml. Graduación habitual de lineal: 10 o 20 mg/ml. Esta ficha usa 20 mg como referencia TPD, no como único SKU.",
+      "confidence": "distribuidor",
+      "sources": [],
+      "caveats": [
+        "Nombre comercial estable en el mercado UE. Esta ficha no reproduce una etiqueta concreta.",
+        "Volumen, graduación y ratio son los habituales del formato. Hay que leer el envase del lote.",
+        "SUPUESTO NO VERIFICADO: no se adjunta aquí un número de notificación TPD ni un código UFI.",
+        "Just Juice vende más de una graduación. 20 mg/ml es la referencia elegida, no la única."
+      ],
+      "tags": ["sales", "tropical", "10ml"],
+      "status": "referenciado",
+      "flavorIds": ["frutal.tropicales"],
+      "draws": ["MTL", "RDL"],
+      "variations": [
+        {
+          "id": "mango-20",
+          "label": "20 mg/ml · 10 ml",
+          "fillVolumeMl": 10,
+          "nicotineMgPerMl": 20,
+          "ratioVgPct": 50,
+          "ratioPgPct": 50,
+          "bottle": "10 ml listo para vapear",
+          "containerCapacityMl": 10,
+          "tpd": "si"
+        }
+      ]
+    }
+  },
+  {
+    "reason": "sin-url-de-fuente",
+    "item": {
+      "domain": "liquid",
+      "id": "ivg-blue-sales",
+      "slug": "ivg-blue-raspberry-sales",
+      "archiveId": "A510-LIQ-IVG-SALES",
+      "brandId": "ivg",
+      "name": "Blue Raspberry",
+      "line": "Blue Raspberry",
+      "genreId": "sales",
+      "summary": "Sales de frambuesa azul de IVG en 10 ml a 20 mg/ml, con frío. Formato de lineal TPD.",
+      "confidence": "distribuidor",
+      "sources": [],
+      "caveats": [
+        "Nombre comercial estable en el mercado UE. Esta ficha no reproduce una etiqueta concreta.",
+        "Volumen, graduación y ratio son los habituales del formato. Hay que leer el envase del lote.",
+        "SUPUESTO NO VERIFICADO: no se adjunta aquí un número de notificación TPD ni un código UFI."
+      ],
+      "tags": ["sales", "ice", "10ml", "20mg"],
+      "status": "referenciado",
+      "flavorIds": ["frutal.bayas", "menta.frio"],
+      "draws": ["MTL", "RDL"],
+      "variations": [
+        {
+          "id": "ivg-blue-20",
+          "label": "20 mg/ml · 10 ml",
+          "fillVolumeMl": 10,
+          "nicotineMgPerMl": 20,
+          "ratioVgPct": 50,
+          "ratioPgPct": 50,
+          "bottle": "10 ml listo para vapear",
+          "containerCapacityMl": 10,
+          "tpd": "si"
+        }
+      ]
+    }
+  },
+  {
+    "reason": "sin-url-de-fuente",
+    "item": {
+      "domain": "liquid",
+      "id": "tribeca",
+      "slug": "halo-tribeca",
+      "archiveId": "A510-LIQ-TRIBECA",
+      "brandId": "halo",
+      "name": "Tribeca",
+      "line": "Tribeca",
+      "genreId": "freebase",
+      "summary": "Freebase de tabaco rubio de Halo en 10 ml. Las graduaciones históricas de lineal incluyen varios escalones por debajo de 20 mg/ml. Esta ficha usa 12 mg/ml como referencia, no como único SKU.",
+      "confidence": "distribuidor",
+      "sources": [],
+      "caveats": [
+        "Nombre comercial estable en el mercado UE. Esta ficha no reproduce una etiqueta concreta.",
+        "Volumen, graduación y ratio son los habituales del formato. Hay que leer el envase del lote.",
+        "SUPUESTO NO VERIFICADO: no se adjunta aquí un número de notificación TPD ni un código UFI.",
+        "12 mg/ml es una referencia de archivo. El estante también ha ofrecido otros escalones."
+      ],
+      "tags": ["freebase", "tabaco", "10ml", "mtl"],
+      "status": "referenciado",
+      "flavorIds": ["tabaco.rubio"],
+      "draws": ["MTL", "RDL"],
+      "variations": [
+        {
+          "id": "tribeca-12",
+          "label": "12 mg/ml · 10 ml",
+          "fillVolumeMl": 10,
+          "nicotineMgPerMl": 12,
+          "ratioVgPct": 50,
+          "ratioPgPct": 50,
+          "bottle": "10 ml listo para vapear",
+          "containerCapacityMl": 10,
+          "tpd": "si"
+        }
+      ]
+    }
+  },
+  {
+    "reason": "sin-url-de-fuente",
+    "item": {
+      "domain": "part",
+      "id": "boquilla-510",
+      "slug": "boquilla-rosca-510",
+      "archiveId": "A510-PART-DT510",
+      "brandId": "especificacion",
+      "name": "Boquilla de rosca 510",
+      "familyId": "boquilla",
+      "subId": "boquilla.510",
+      "summary": "Drip tip de rosca 510 para atomizadores que la usen. No implica que el tanque del kit sea 510 y no 810.",
+      "confidence": "ficha",
+      "sources": [],
+      "caveats": [
+        "Muchos sub-ohm usan boquilla 810. Hay que mirar el tanque, no el conector del mod.",
+        "SUPUESTO NO VERIFICADO como recambio oficial de una marca concreta."
+      ],
+      "tags": ["boquilla", "510"],
+      "status": "referenciado",
+      "fitsPlatformIds": [],
+      "fitsBattery": null,
+      "fitsConnector": "510",
+      "spec": "Rosca 510. El diámetro interior no se fija: cambia con el fabricante del tanque.",
+      "quantityNote": "Una por atomizador, si el tanque es de boquilla 510."
+    }
+  }
+]
