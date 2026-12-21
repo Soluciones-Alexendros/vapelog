@@ -165,3 +165,31 @@ test("CLI exit 2 con fichero ausente", () => {
   assert.equal(r.status, 2);
   assert.match(r.stderr, /no se pudo leer/);
 });
+
+test("parseReleaseReadyNeedsFromCi acepta needs en la línea siguiente y corta al job siguiente", () => {
+  const yaml = `jobs:
+  release-ready:
+    needs:
+      [quality, test]
+  other:
+    needs: [quality]
+`;
+  assert.deepEqual(parseReleaseReadyNeedsFromCi(yaml), ["quality", "test"]);
+  assert.equal(parseReleaseReadyNeedsFromCi("jobs:\n  quality:\n    runs-on: x\n"), null);
+  assert.deepEqual(
+    parseReleaseReadyNeedsFromCi(
+      "jobs:\n  release-ready:\n    needs: [quality, test]\n  other:\n    runs-on: x\n",
+    ),
+    ["quality", "test"],
+  );
+  assert.equal(
+    parseReleaseReadyNeedsFromCi(
+      "jobs:\n  release-ready:\n    runs-on: x\n  other:\n    needs: [quality]\n",
+    ),
+    null,
+  );
+});
+
+test("evaluateReleaseReady rechaza null", () => {
+  assert.equal(evaluateReleaseReady(null).ok, false);
+});

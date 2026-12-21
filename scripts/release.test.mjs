@@ -3,10 +3,23 @@ import test from "node:test";
 import {
   buildChangelog,
   detectBump,
+  latestTag,
   nextVersion,
   planRelease,
   reconcilePublishedVersion,
 } from "./release.mjs";
+
+test("latestTag devuelve null si git describe falla", () => {
+  assert.equal(
+    latestTag({
+      run: () => {
+        throw new Error("no tags");
+      },
+    }),
+    null,
+  );
+  assert.equal(latestTag({ run: () => "v0.15.2" }), "v0.15.2");
+});
 
 test("nextVersion aplica major/minor/patch", () => {
   assert.equal(nextVersion("1.2.3", "major"), "2.0.0");

@@ -1,5 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { spawnSync } from "node:child_process";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 import {
   PRODUCTION_HOST,
   detectVercelRateLimit,
@@ -8,7 +11,10 @@ import {
   pickPreviewUrl,
   probePreviewReady,
   protectionBypassHeaders,
+  stripUrlForLog,
 } from "./wait-preview-url.mjs";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 test("pickPreviewUrl ignora producción y entornos no Preview", () => {
   assert.equal(
@@ -240,6 +246,150 @@ test("probePreviewReady sigue un 3xx al mismo host una sola vez", async () => {
     "https://preview.example.test/",
     "https://preview.example.test/build-manifest.json",
   ]);
+});
+
+test("stripUrlForLog quita query y hash; URL inválida no se filtra en claro", () => {
+  assert.equal(
+    stripUrlForLog("https://preview.example.test/path?token=secreto#frag"),
+    "https://preview.example.test/path",
+  );
+  assert.equal(stripUrlForLog("no-es-url"), "[url-inválida]");
+});
+
+test("pickPreviewUrl ignora URL de preview malformada y usa target_url", () => {
+  assert.equal(
+    pickPreviewUrl([
+      {
+        state: "success",
+        environment: "Preview",
+        environment_url: "://roto",
+        created_at: "2026-10-30T12:00:00Z",
+      },
+      {
+        state: "success",
+        environment: "Preview",
+        target_url: "https://vapelog-git-feat-xxx.vercel.app/",
+        created_at: "2026-10-30T11:00:00Z",
+      },
+    ]),
+    "https://vapelog-git-feat-xxx.vercel.app",
+  );
+});
+
+test("detectVercelRateLimit lee statuses combinados", () => {
+  assert.equal(
+    detectVercelRateLimit(
+      { check_runs: [] },
+      {
+        statuses: [
+          {
+            context: "Vercel",
+            description: "rate limit exceeded",
+            target_url: "https://vercel.com",
+          },
+        ],
+      },
+    ),
+    true,
+  );
+});
+
+test("probePreviewReady cubre HTTP no OK, manifiesto 404 y redirect de manifiesto", async () => {
+  await assert.rejects(
+    () =>
+      probePreviewReady("https://preview.example.test", "sha", {
+        fetchImpl: async () =>
+          /** @type {Response} */ ({
+            ok: false,
+            status: 500,
+            headers: { get: () => null },
+            json: async () => ({}),
+          }),
+        bypassHeaders: {},
+      }),
+    /Preview HTTP 500/,
+  );
+
+  await assert.rejects(
+    () =>
+      probePreviewReady("https://preview.example.test", "sha", {
+        fetchImpl: async (input) => {
+          const url = String(input);
+          if (url.endsWith("/build-manifest.json")) {
+            return /** @type {Response} */ ({
+              ok: false,
+              status: 404,
+              headers: { get: () => null },
+              json: async () => ({}),
+            });
+          }
+          return /** @type {Response} */ ({
+            ok: true,
+            status: 200,
+            headers: { get: () => null },
+            json: async () => ({}),
+          });
+        },
+        bypassHeaders: {},
+      }),
+    /build-manifest.json HTTP 404/,
+  );
+
+  await assert.rejects(
+    () =>
+      probePreviewReady("https://preview.example.test", "sha", {
+        fetchImpl: async (input) => {
+          const url = String(input);
+          if (url.endsWith("/build-manifest.json")) {
+            return /** @type {Response} */ ({
+              ok: false,
+              status: 302,
+              headers: { get: () => "https://preview.example.test/login" },
+              json: async () => ({}),
+            });
+          }
+          return /** @type {Response} */ ({
+            ok: true,
+            status: 200,
+            headers: { get: () => null },
+            json: async () => ({}),
+          });
+        },
+        bypassHeaders: {},
+      }),
+    /build-manifest.json redirige/,
+  );
+});
+
+test("probePreviewReady trata location ilegible como host vacío", async () => {
+  await assert.rejects(
+    () =>
+      probePreviewReady("https://preview.example.test", "sha", {
+        fetchImpl: async () =>
+          /** @type {Response} */ ({
+            ok: false,
+            status: 302,
+            headers: { get: () => "http://[::invalid" },
+            json: async () => ({}),
+          }),
+        bypassHeaders: {},
+      }),
+    /redirige a host no Preview|redirect/,
+  );
+});
+
+test("CLI wait-preview-url sale 2 sin SHA, repo o token", () => {
+  const env = { ...process.env };
+  delete env.GITHUB_REPOSITORY;
+  delete env.GH_TOKEN;
+  delete env.GITHUB_TOKEN;
+  const r = spawnSync(process.execPath, [join(ROOT, "scripts/wait-preview-url.mjs")], {
+    cwd: ROOT,
+    encoding: "utf8",
+    env,
+  });
+  assert.equal(r.status, 2);
+  assert.match(r.stderr, /Uso:/);
 });
 
 test("probePreviewReady falla si el 3xx al mismo host se repite", async () => {
