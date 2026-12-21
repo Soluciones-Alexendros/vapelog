@@ -137,7 +137,12 @@ describe("consulta, chips y tabla", () => {
     assert.ok(facets.some((facet) => facet.key === "bateria"));
     assert.ok(facets.some((facet) => facet.key === "potencia"));
     const partsFacets = buildFacets("part", {});
-    assert.ok(partsFacets.some((facet) => facet.key === "conector"));
+    assert.equal(
+      partsFacets.some((facet) => facet.key === "conector"),
+      false,
+      "ningún componente publicado declara fitsConnector 510 tras retirar boquilla-rosca-510",
+    );
+    assert.ok(parts.every((part) => part.fitsConnector !== "510"));
   });
 
   it("chipsFor etiqueta cada filtro activo y without limpia familia+sub", () => {
