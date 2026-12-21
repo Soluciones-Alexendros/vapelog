@@ -544,7 +544,10 @@ describe("regresión de catálogo", () => {
     const device = deviceBySlug("geekvape-aegis-legend-2");
     assert.ok(device);
     if (!device) return;
-    assert.ok(parts.some((part) => part.slug === "boquilla-rosca-510"));
+    assert.equal(
+      parts.some((part) => part.slug === "boquilla-rosca-510"),
+      false,
+    );
     const fitted = partsForDevice(device, parts);
     assert.ok(fitted.every((part) => part.slug !== "boquilla-rosca-510"));
   });

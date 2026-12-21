@@ -1,0 +1,145 @@
+[
+  {
+    "domain": "part",
+    "id": "celda-18650",
+    "slug": "celda-18650-alto-drenaje",
+    "archiveId": "A510-PART-18650",
+    "brandId": "especificacion",
+    "name": "Celda 18650 de alto drenaje",
+    "familyId": "bateria",
+    "subId": "bateria.18650",
+    "summary": "Requisito de los mods que no traen batería. No es un SKU de Voopoo ni de Geekvape: es la celda que el aparato exige para funcionar.",
+    "confidence": "ficha",
+    "sources": [
+      {
+        "label": "Voopoo — Drag X, batería excluida",
+        "url": "https://www.voopoo.com/drag-series/drag-x.html"
+      }
+    ],
+    "caveats": [
+      "No se fija marca, mAh ni CDR. Una 18650 de linterna no sirve para 80 W o 200 W.",
+      "Terminal plano. El botón superior de algunas celdas no cierra el portapilas.",
+      "Cargar fuera del mod cuando se pueda. El USB del aparato no sustituye un cargador externo.",
+      "SUPUESTO NO VERIFICADO: ninguna de estas marcas publica aquí un modelo concreto de celda."
+    ],
+    "tags": ["18650", "bateria", "cdr"],
+    "status": "referenciado",
+    "fitsPlatformIds": [],
+    "fitsBattery": "18650",
+    "fitsConnector": null,
+    "spec": "18650 · terminal plano · química de alto drenaje (INR/IMR). El CDR manda, no los mAh.",
+    "quantityNote": "Una celda por hueco. El Legend 2 lleva dos; el Drag X, una."
+  },
+  {
+    "domain": "part",
+    "id": "boquilla-xlim",
+    "slug": "boquilla-xlim",
+    "archiveId": "A510-PART-BOQUILLA-XLIM",
+    "brandId": "oxva",
+    "name": "Boquilla del cartucho XLIM",
+    "familyId": "boquilla",
+    "subId": "boquilla.capsula",
+    "summary": "La boquilla del XLIM es la propia cápsula. Cambiar de calada es cambiar de cartucho, no de drip tip.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "OXVA — cartucho XLIM",
+        "url": "https://www.oxva.com/es/pages/xlim-refillable-cartridge"
+      }
+    ],
+    "caveats": [
+      "No se vende suelta en la ficha usada: va moldeada en la cápsula. El recambio es la cápsula entera."
+    ],
+    "tags": ["boquilla", "xlim"],
+    "status": "referenciado",
+    "fitsPlatformIds": ["xlim"],
+    "fitsBattery": null,
+    "fitsConnector": null,
+    "spec": "Boquilla fija de la cápsula. Sin rosca 510 ni 810.",
+    "quantityNote": "Una por cápsula."
+  },
+  {
+    "domain": "part",
+    "id": "boquilla-xros",
+    "slug": "boquilla-xros",
+    "archiveId": "A510-PART-BOQUILLA-XROS",
+    "brandId": "vaporesso",
+    "name": "Boquilla de la cápsula XROS",
+    "familyId": "boquilla",
+    "subId": "boquilla.capsula",
+    "summary": "En XROS la boquilla viaja con la cápsula COREX. No hay coil ni drip tip sueltos.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Ecigone — ficha XROS 4",
+        "url": "https://ecigone.co.uk/products/vaporesso-xros-4-pod-vape-kit"
+      }
+    ],
+    "caveats": [
+      "No se vende suelta en la ficha usada: va moldeada en la cápsula. El recambio es la cápsula entera."
+    ],
+    "tags": ["boquilla", "xros"],
+    "status": "referenciado",
+    "fitsPlatformIds": ["xros"],
+    "fitsBattery": null,
+    "fitsConnector": null,
+    "spec": "Boquilla fija de la cápsula. Sin rosca 510 ni 810.",
+    "quantityNote": "Una por cápsula."
+  },
+  {
+    "domain": "part",
+    "id": "boquilla-gtx",
+    "slug": "boquilla-gtx",
+    "archiveId": "A510-PART-BOQUILLA-GTX",
+    "brandId": "vaporesso",
+    "name": "Boquilla del pod LUXE X",
+    "familyId": "boquilla",
+    "subId": "boquilla.capsula",
+    "summary": "En el LUXE X la boquilla forma parte del pod. La pieza que se sustituye por desgaste de sabor es la coil GTX, no un drip tip.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Vaporesso — serie LUXE X",
+        "url": "https://www.vaporesso.com/series-product/luxe-x-series/luxe-x"
+      }
+    ],
+    "caveats": [
+      "No se vende suelta en la ficha usada: va moldeada en la cápsula. El recambio es la cápsula entera."
+    ],
+    "tags": ["boquilla", "gtx"],
+    "status": "referenciado",
+    "fitsPlatformIds": ["gtx"],
+    "fitsBattery": null,
+    "fitsConnector": null,
+    "spec": "Boquilla fija de la cápsula. Sin rosca 510 ni 810.",
+    "quantityNote": "Una por cápsula."
+  },
+  {
+    "domain": "part",
+    "id": "boquilla-pnp",
+    "slug": "boquilla-pnp",
+    "archiveId": "A510-PART-BOQUILLA-PNP",
+    "brandId": "voopoo",
+    "name": "Boquilla del pod PnP",
+    "familyId": "boquilla",
+    "subId": "boquilla.capsula",
+    "summary": "En el Drag X la boquilla va en el pod PnP. La pieza eléctrica de recambio es la coil PnP.",
+    "confidence": "fabricante",
+    "sources": [
+      {
+        "label": "Voopoo — Drag X",
+        "url": "https://www.voopoo.com/drag-series/drag-x.html"
+      }
+    ],
+    "caveats": [
+      "No se vende suelta en la ficha usada: va moldeada en la cápsula. El recambio es la cápsula entera."
+    ],
+    "tags": ["boquilla", "pnp"],
+    "status": "referenciado",
+    "fitsPlatformIds": ["pnp"],
+    "fitsBattery": null,
+    "fitsConnector": null,
+    "spec": "Boquilla fija de la cápsula. Sin rosca 510 ni 810.",
+    "quantityNote": "Una por cápsula."
+  }
+]

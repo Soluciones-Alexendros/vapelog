@@ -34,6 +34,8 @@
     "sitemap": "node scripts/build-sitemap.mjs",
     "images": "node scripts/build-images.mjs",
     "completeness": "node --experimental-strip-types scripts/completeness.mjs",
+    "catalog:export": "node --experimental-strip-types scripts/catalog-export.mjs",
+    "catalog:capture": "node --experimental-strip-types scripts/catalog-capture.mjs",
     "a11y": "node scripts/a11y-pass.mjs",
     "browser:matrix": "node scripts/browser-matrix.mjs",
     "firefox:smoke": "node scripts/firefox-smoke.mjs",

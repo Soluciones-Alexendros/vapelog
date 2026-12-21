@@ -6,6 +6,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { format } from "prettier";
 import { coils, devices, liquids, parts } from "../src/data/catalog.ts";
 import { completion } from "../src/data/completion.ts";
 
@@ -56,5 +57,6 @@ for (const [label, items] of groups) {
 }
 
 await mkdir(dirname(OUT), { recursive: true });
-await writeFile(OUT, md);
+const formatted = await format(md, { filepath: OUT });
+await writeFile(OUT, formatted);
 console.log(`wrote ${OUT}`);

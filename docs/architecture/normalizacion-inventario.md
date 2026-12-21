@@ -11,21 +11,21 @@
 
 ## Versiones
 
-| Constante          | Valor actual               | Significado                             |
-| ------------------ | -------------------------- | --------------------------------------- |
-| `SCHEMA_VERSION`   | `1.3.0`                    | Contrato TypeScript y reglas de dominio |
-| `CATALOG_REVISION` | `2026-10-16.normalizacion` | Contenido del catálogo en archivos      |
+| Constante          | Valor actual                          | Significado                             |
+| ------------------ | ------------------------------------- | --------------------------------------- |
+| `SCHEMA_VERSION`   | `1.5.0`                               | Contrato TypeScript y reglas de dominio |
+| `CATALOG_REVISION` | `2026-12-21.json-retirada-sin-fuente` | Contenido del catálogo en JSON          |
 
 ## Entidades actuales (fase 1)
 
-| Dominio                     | Responsabilidad                   | Archivos principales         |
-| --------------------------- | --------------------------------- | ---------------------------- |
-| `device`                    | Mods y kits                       | `catalog.ts`, `devices*.ts`  |
-| `coil`                      | Resistencias, cápsulas, cabezales | `heads.ts`, `catalog.ts`     |
-| `liquid`                    | Producto + `variations[]`         | `liquids-*.ts`, `catalog.ts` |
-| `part`                      | Accesorios                        | `catalog.ts`                 |
-| `platform`                  | Agrupación comercial              | `catalog.ts`                 |
-| `taxon` / `genre` / `brand` | Taxonomías y marcas               | `catalog.ts`                 |
+| Dominio                     | Responsabilidad                   | Archivos principales        |
+| --------------------------- | --------------------------------- | --------------------------- |
+| `device`                    | Mods y kits                       | `records/devices.json`      |
+| `coil`                      | Resistencias, cápsulas, cabezales | `records/coils.json`        |
+| `liquid`                    | Producto + `variations[]`         | `records/liquids.json`      |
+| `part`                      | Accesorios                        | `records/parts.json`        |
+| `platform`                  | Agrupación comercial              | `records/dictionaries.json` |
+| `taxon` / `genre` / `brand` | Taxonomías y marcas               | `records/dictionaries.json` |
 
 Proyecciones de navegación: `/dispositivos`, `/resistencias`, `/liquidos`,
 `/componentes`.

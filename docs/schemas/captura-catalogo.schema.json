@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vapelog.local/schemas/captura-catalogo.schema.json",
+  "title": "Lote de captura Vapelog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["captureSchemaVersion", "catalogSchemaVersion", "capturedAt", "records"],
+  "properties": {
+    "captureSchemaVersion": { "const": "1.0.0" },
+    "catalogSchemaVersion": { "const": "1.5.0" },
+    "catalogRevision": { "type": ["string", "null"] },
+    "capturedAt": { "type": ["string", "null"] },
+    "operatorNote": { "type": ["string", "null"] },
+    "records": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/record" }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "url"],
+      "properties": {
+        "label": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "minLength": 1 }
+      }
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["intent", "item"],
+      "properties": {
+        "intent": { "enum": ["alta", "actualizacion"] },
+        "item": { "$ref": "#/$defs/item" },
+        "fieldEvidence": { "type": "array" }
+      }
+    },
+    "item": {
+      "type": "object",
+      "required": [
+        "domain",
+        "id",
+        "slug",
+        "archiveId",
+        "brandId",
+        "name",
+        "summary",
+        "confidence",
+        "sources",
+        "status"
+      ],
+      "properties": {
+        "domain": { "enum": ["device", "coil", "liquid", "part"] },
+        "id": { "type": "string", "minLength": 1 },
+        "slug": { "type": "string", "minLength": 1 },
+        "archiveId": { "type": "string", "minLength": 1 },
+        "brandId": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "summary": { "type": "string", "minLength": 1 },
+        "confidence": { "enum": ["fabricante", "ficha", "distribuidor"] },
+        "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+        "status": { "enum": ["referenciado", "historico"] }
+      }
+    }
+  }
+}

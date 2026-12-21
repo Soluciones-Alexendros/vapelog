@@ -1,0 +1,733 @@
+{
+  "brands": [
+    {
+      "id": "vaporesso",
+      "name": "Vaporesso",
+      "country": "China"
+    },
+    {
+      "id": "oxva",
+      "name": "OXVA",
+      "country": "China"
+    },
+    {
+      "id": "geekvape",
+      "name": "Geekvape",
+      "country": "China"
+    },
+    {
+      "id": "vampire-vape",
+      "name": "Vampire Vape",
+      "country": "Reino Unido"
+    },
+    {
+      "id": "dinner-lady",
+      "name": "Dinner Lady",
+      "country": "Reino Unido"
+    },
+    {
+      "id": "nasty",
+      "name": "Nasty Juice",
+      "country": "Malasia"
+    },
+    {
+      "id": "just-juice",
+      "name": "Just Juice",
+      "country": "Reino Unido"
+    },
+    {
+      "id": "ivg",
+      "name": "IVG",
+      "country": "Reino Unido"
+    },
+    {
+      "id": "halo",
+      "name": "Halo",
+      "country": "Estados Unidos"
+    },
+    {
+      "id": "voopoo",
+      "name": "Voopoo",
+      "country": "China"
+    },
+    {
+      "id": "drifter",
+      "name": "Drifter",
+      "country": "Reino Unido"
+    },
+    {
+      "id": "herrera",
+      "name": "Herrera",
+      "country": "España"
+    },
+    {
+      "id": "kings-crest",
+      "name": "King's Crest",
+      "country": "Estados Unidos"
+    },
+    {
+      "id": "bombo",
+      "name": "Bombo",
+      "country": "España"
+    },
+    {
+      "id": "especificacion",
+      "name": "Especificación",
+      "country": "—"
+    }
+  ],
+  "platforms": [
+    {
+      "id": "xros",
+      "name": "Vaporesso XROS"
+    },
+    {
+      "id": "xlim",
+      "name": "OXVA XLIM"
+    },
+    {
+      "id": "geekvape-z",
+      "name": "Geekvape Z"
+    },
+    {
+      "id": "xlim-04",
+      "name": "OXVA XLIM 0,4 Ω"
+    },
+    {
+      "id": "gtx",
+      "name": "Vaporesso GTX"
+    },
+    {
+      "id": "prix",
+      "name": "Vaporesso PRIX"
+    },
+    {
+      "id": "pnp",
+      "name": "Voopoo PnP"
+    },
+    {
+      "id": "pnp-x",
+      "name": "Voopoo PnP X"
+    },
+    {
+      "id": "argus",
+      "name": "Voopoo Argus"
+    },
+    {
+      "id": "vmate",
+      "name": "Voopoo VMATE"
+    },
+    {
+      "id": "vrizz",
+      "name": "Voopoo VRIZZ"
+    },
+    {
+      "id": "nexlim",
+      "name": "OXVA NeXLIM"
+    },
+    {
+      "id": "geekvape-b",
+      "name": "Geekvape B"
+    },
+    {
+      "id": "geekvape-soul",
+      "name": "Geekvape Soul"
+    },
+    {
+      "id": "geekvape-nano",
+      "name": "Geekvape Aegis Nano"
+    },
+    {
+      "id": "geekvape-go",
+      "name": "Geekvape GO"
+    },
+    {
+      "id": "gti",
+      "name": "Vaporesso GTi"
+    },
+    {
+      "id": "gtr",
+      "name": "Vaporesso GTR"
+    },
+    {
+      "id": "gt",
+      "name": "Vaporesso GT"
+    },
+    {
+      "id": "geekvape-p",
+      "name": "Geekvape P"
+    },
+    {
+      "id": "geekvape-q",
+      "name": "Geekvape Q"
+    },
+    {
+      "id": "geekvape-u",
+      "name": "Geekvape U"
+    },
+    {
+      "id": "geekvape-m",
+      "name": "Geekvape M"
+    },
+    {
+      "id": "geekvape-g",
+      "name": "Geekvape G"
+    }
+  ],
+  "taxa": [
+    {
+      "id": "pod",
+      "domain": "device",
+      "parentId": null,
+      "es": "Sistemas de cápsula",
+      "en": "Pod systems"
+    },
+    {
+      "id": "pod.abierto",
+      "domain": "device",
+      "parentId": "pod",
+      "es": "Pods abiertos rellenables",
+      "en": "Open refillable pods"
+    },
+    {
+      "id": "pod.sellado",
+      "domain": "device",
+      "parentId": "pod",
+      "es": "Cápsula sellada reemplazable",
+      "en": "Sealed replaceable pod"
+    },
+    {
+      "id": "pen",
+      "domain": "device",
+      "parentId": null,
+      "es": "Tubulares",
+      "en": "Pen-style"
+    },
+    {
+      "id": "pen.regulado",
+      "domain": "device",
+      "parentId": "pen",
+      "es": "Pen regulado",
+      "en": "Regulated pen"
+    },
+    {
+      "id": "mod",
+      "domain": "device",
+      "parentId": null,
+      "es": "Mods regulados",
+      "en": "Regulated mods"
+    },
+    {
+      "id": "mod.dual",
+      "domain": "device",
+      "parentId": "mod",
+      "es": "Dos celdas externas",
+      "en": "Dual external cells"
+    },
+    {
+      "id": "capsula",
+      "domain": "coil",
+      "parentId": null,
+      "es": "Cápsula con resistencia integrada",
+      "en": "Pod with built-in coil"
+    },
+    {
+      "id": "capsula.xros",
+      "domain": "coil",
+      "parentId": "capsula",
+      "es": "XROS",
+      "en": "XROS"
+    },
+    {
+      "id": "capsula.xlim",
+      "domain": "coil",
+      "parentId": "capsula",
+      "es": "XLIM",
+      "en": "XLIM"
+    },
+    {
+      "id": "tanque",
+      "domain": "coil",
+      "parentId": null,
+      "es": "Resistencia de tanque",
+      "en": "Tank coil"
+    },
+    {
+      "id": "tanque.z",
+      "domain": "coil",
+      "parentId": "tanque",
+      "es": "Serie Z",
+      "en": "Z series"
+    },
+    {
+      "id": "frutal",
+      "domain": "flavor",
+      "parentId": null,
+      "es": "Frutal",
+      "en": "Fruit"
+    },
+    {
+      "id": "frutal.bayas",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Bayas",
+      "en": "Berries"
+    },
+    {
+      "id": "frutal.citricos",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Cítricos",
+      "en": "Citrus"
+    },
+    {
+      "id": "frutal.tropicales",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Tropicales",
+      "en": "Tropical"
+    },
+    {
+      "id": "postre",
+      "domain": "flavor",
+      "parentId": null,
+      "es": "Postre",
+      "en": "Dessert"
+    },
+    {
+      "id": "postre.tarta",
+      "domain": "flavor",
+      "parentId": "postre",
+      "es": "Tartas",
+      "en": "Tarts"
+    },
+    {
+      "id": "tabaco",
+      "domain": "flavor",
+      "parentId": null,
+      "es": "Tabaco",
+      "en": "Tobacco"
+    },
+    {
+      "id": "tabaco.rubio",
+      "domain": "flavor",
+      "parentId": "tabaco",
+      "es": "Rubio",
+      "en": "Virginia-style"
+    },
+    {
+      "id": "menta",
+      "domain": "flavor",
+      "parentId": null,
+      "es": "Mentolado",
+      "en": "Menthol"
+    },
+    {
+      "id": "menta.frio",
+      "domain": "flavor",
+      "parentId": "menta",
+      "es": "Frío",
+      "en": "Ice"
+    },
+    {
+      "id": "complejo",
+      "domain": "flavor",
+      "parentId": null,
+      "es": "Complejo",
+      "en": "Complex"
+    },
+    {
+      "id": "complejo.anisado",
+      "domain": "flavor",
+      "parentId": "complejo",
+      "es": "Anisado",
+      "en": "Anise"
+    },
+    {
+      "id": "frutal.uva",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Uva",
+      "en": "Grape"
+    },
+    {
+      "id": "frutal.manzana",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Manzana",
+      "en": "Apple"
+    },
+    {
+      "id": "frutal.melocoton",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Melocotón",
+      "en": "Peach"
+    },
+    {
+      "id": "frutal.kiwi",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Kiwi",
+      "en": "Kiwi"
+    },
+    {
+      "id": "frutal.lychee",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Lychee",
+      "en": "Lychee"
+    },
+    {
+      "id": "frutal.mango",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Mango",
+      "en": "Mango"
+    },
+    {
+      "id": "frutal.pina",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Piña",
+      "en": "Pineapple"
+    },
+    {
+      "id": "frutal.coco",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Coco",
+      "en": "Coconut"
+    },
+    {
+      "id": "frutal.sandia",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Sandía",
+      "en": "Watermelon"
+    },
+    {
+      "id": "frutal.fresa",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Fresa",
+      "en": "Strawberry"
+    },
+    {
+      "id": "frutal.cereza",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Cereza",
+      "en": "Cherry"
+    },
+    {
+      "id": "frutal.pera",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Pera",
+      "en": "Pear"
+    },
+    {
+      "id": "frutal.guayaba",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Guayaba",
+      "en": "Guava"
+    },
+    {
+      "id": "frutal.arandano",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Arándano",
+      "en": "Blueberry"
+    },
+    {
+      "id": "frutal.frambuesa",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Frambuesa",
+      "en": "Raspberry"
+    },
+    {
+      "id": "frutal.platano",
+      "domain": "flavor",
+      "parentId": "frutal",
+      "es": "Plátano",
+      "en": "Banana"
+    },
+    {
+      "id": "postre.chocolate",
+      "domain": "flavor",
+      "parentId": "postre",
+      "es": "Chocolate",
+      "en": "Chocolate"
+    },
+    {
+      "id": "postre.helado",
+      "domain": "flavor",
+      "parentId": "postre",
+      "es": "Helado",
+      "en": "Ice cream"
+    },
+    {
+      "id": "postre.miel",
+      "domain": "flavor",
+      "parentId": "postre",
+      "es": "Miel",
+      "en": "Honey"
+    },
+    {
+      "id": "golosina",
+      "domain": "flavor",
+      "parentId": null,
+      "es": "Golosina",
+      "en": "Candy"
+    },
+    {
+      "id": "golosina.caramelo",
+      "domain": "flavor",
+      "parentId": "golosina",
+      "es": "Caramelo",
+      "en": "Caramel"
+    },
+    {
+      "id": "golosina.chicle",
+      "domain": "flavor",
+      "parentId": "golosina",
+      "es": "Chicle",
+      "en": "Bubblegum"
+    },
+    {
+      "id": "bebida",
+      "domain": "flavor",
+      "parentId": null,
+      "es": "Bebida",
+      "en": "Drink"
+    },
+    {
+      "id": "bebida.refresco",
+      "domain": "flavor",
+      "parentId": "bebida",
+      "es": "Refresco",
+      "en": "Soda"
+    },
+    {
+      "id": "bebida.mojito",
+      "domain": "flavor",
+      "parentId": "bebida",
+      "es": "Mojito",
+      "en": "Mojito"
+    },
+    {
+      "id": "bebida.ice-tea",
+      "domain": "flavor",
+      "parentId": "bebida",
+      "es": "Té helado",
+      "en": "Iced tea"
+    },
+    {
+      "id": "bebida.cafe",
+      "domain": "flavor",
+      "parentId": "bebida",
+      "es": "Café",
+      "en": "Coffee"
+    },
+    {
+      "id": "frutos-secos",
+      "domain": "flavor",
+      "parentId": null,
+      "es": "Frutos secos",
+      "en": "Nuts"
+    },
+    {
+      "id": "especias",
+      "domain": "flavor",
+      "parentId": null,
+      "es": "Especias",
+      "en": "Spices"
+    },
+    {
+      "id": "especias.canela",
+      "domain": "flavor",
+      "parentId": "especias",
+      "es": "Canela",
+      "en": "Cinnamon"
+    },
+    {
+      "id": "capsula.gtx",
+      "domain": "coil",
+      "parentId": "capsula",
+      "es": "GTX",
+      "en": "GTX"
+    },
+    {
+      "id": "tanque.pnp",
+      "domain": "coil",
+      "parentId": "tanque",
+      "es": "PnP",
+      "en": "PnP"
+    },
+    {
+      "id": "tanque.b",
+      "domain": "coil",
+      "parentId": "tanque",
+      "es": "Serie B",
+      "en": "B series"
+    },
+    {
+      "id": "tanque.gtx",
+      "domain": "coil",
+      "parentId": "tanque",
+      "es": "GTX de tanque",
+      "en": "GTX tank coil"
+    },
+    {
+      "id": "tabaco.neto",
+      "domain": "flavor",
+      "parentId": "tabaco",
+      "es": "Tabaco neto",
+      "en": "NET tobacco"
+    },
+    {
+      "id": "tabaco.criollo",
+      "domain": "flavor",
+      "parentId": "tabaco",
+      "es": "Criollo",
+      "en": "Criollo"
+    },
+    {
+      "id": "tabaco.corojo",
+      "domain": "flavor",
+      "parentId": "tabaco",
+      "es": "Corojo",
+      "en": "Corojo"
+    },
+    {
+      "id": "tabaco.habano",
+      "domain": "flavor",
+      "parentId": "tabaco",
+      "es": "Habano",
+      "en": "Habano"
+    },
+    {
+      "id": "postre.crema",
+      "domain": "flavor",
+      "parentId": "postre",
+      "es": "Cremas",
+      "en": "Creams"
+    },
+    {
+      "id": "bateria",
+      "domain": "part",
+      "parentId": null,
+      "es": "Baterías",
+      "en": "Batteries"
+    },
+    {
+      "id": "bateria.18650",
+      "domain": "part",
+      "parentId": "bateria",
+      "es": "Celda 18650",
+      "en": "18650 cell"
+    },
+    {
+      "id": "boquilla",
+      "domain": "part",
+      "parentId": null,
+      "es": "Boquillas",
+      "en": "Mouthpieces"
+    },
+    {
+      "id": "boquilla.510",
+      "domain": "part",
+      "parentId": "boquilla",
+      "es": "Rosca 510",
+      "en": "510 drip tip"
+    },
+    {
+      "id": "boquilla.capsula",
+      "domain": "part",
+      "parentId": "boquilla",
+      "es": "Integrada en la cápsula",
+      "en": "Built into the pod"
+    },
+    {
+      "id": "tanque.gti",
+      "domain": "coil",
+      "parentId": "tanque",
+      "es": "GTi",
+      "en": "GTi"
+    },
+    {
+      "id": "tanque.gtr",
+      "domain": "coil",
+      "parentId": "tanque",
+      "es": "GTR",
+      "en": "GTR"
+    },
+    {
+      "id": "tanque.gt",
+      "domain": "coil",
+      "parentId": "tanque",
+      "es": "GT",
+      "en": "GT"
+    },
+    {
+      "id": "tanque.p",
+      "domain": "coil",
+      "parentId": "tanque",
+      "es": "Serie P",
+      "en": "P series"
+    },
+    {
+      "id": "tanque.m",
+      "domain": "coil",
+      "parentId": "tanque",
+      "es": "Serie M",
+      "en": "M series"
+    },
+    {
+      "id": "tanque.g",
+      "domain": "coil",
+      "parentId": "tanque",
+      "es": "Serie G",
+      "en": "G series"
+    },
+    {
+      "id": "capsula.q",
+      "domain": "coil",
+      "parentId": "capsula",
+      "es": "Q",
+      "en": "Q"
+    },
+    {
+      "id": "capsula.u",
+      "domain": "coil",
+      "parentId": "capsula",
+      "es": "U",
+      "en": "U"
+    }
+  ],
+  "liquidGenres": [
+    {
+      "id": "sales",
+      "es": "Sales de nicotina",
+      "en": "Nicotine salts"
+    },
+    {
+      "id": "freebase",
+      "es": "Freebase",
+      "en": "Freebase"
+    },
+    {
+      "id": "shortfill",
+      "es": "Shortfill 0 mg",
+      "en": "0 mg shortfill"
+    },
+    {
+      "id": "aroma",
+      "es": "Aromas concentrados",
+      "en": "Concentrates"
+    }
+  ]
+}

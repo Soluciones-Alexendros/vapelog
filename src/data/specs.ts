@@ -1,9 +1,12 @@
 import { platformById } from "./catalog.ts";
+import { consultedAtDisplay, fieldEvidenceFor, fieldValueIsPublishable } from "./field-evidence.ts";
 import { defsFor } from "./spec-def.ts";
 import { formatPlain } from "../components/labels.ts";
+import type { FieldEvidence } from "./evidence.ts";
 import type { CatalogItem, Device, Liquid, LiquidVariation, Part } from "./types.ts";
+import { UNPUBLISHED_DISPLAY } from "./unpublished.ts";
 
-export const EMPTY = "Sin dato publicado";
+export const EMPTY = UNPUBLISHED_DISPLAY;
 
 export interface SpecFact {
   key: string;
@@ -14,6 +17,8 @@ export interface SpecFact {
   published: boolean;
   unit: string | null;
   confidence: string | null;
+  evidence: FieldEvidence | null;
+  consultedAtDisplay: string;
 }
 
 export interface SpecGroup {
@@ -49,7 +54,9 @@ export function powerSummary(device: Device): string {
 export function specFacts(item: CatalogItem): SpecFact[] {
   return defsFor(item.domain).map((row) => {
     const value = row.read(item);
-    const published = value != null && value.trim() !== "";
+    const hasValue = value != null && value.trim() !== "";
+    const evidence = hasValue ? fieldEvidenceFor(item, row.key) : null;
+    const published = hasValue && fieldValueIsPublishable(item, row.key);
     const confidence = published ? (row.confidence?.(item) ?? null) : null;
     return {
       key: row.key,
@@ -59,6 +66,8 @@ export function specFacts(item: CatalogItem): SpecFact[] {
       published,
       unit: row.unit,
       confidence,
+      evidence,
+      consultedAtDisplay: consultedAtDisplay(evidence),
       display: published ? (row.unit ? `${value} ${row.unit}` : value!.trim()) : EMPTY,
     };
   });
@@ -113,6 +122,8 @@ export function variationRows(liquid: Liquid): SpecFact[] {
     published: true,
     unit: null,
     confidence: null,
+    evidence: fieldEvidenceFor(liquid, variation.id),
+    consultedAtDisplay: consultedAtDisplay(fieldEvidenceFor(liquid, variation.id)),
   }));
 }
 
