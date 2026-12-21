@@ -2,9 +2,11 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import {
   discoverUnitTestFiles,
+  childTestEnv,
   isCoverageExcluded,
   isInCoverageUniverse,
   listCoverageUniverseFiles,
+  normalizeLcovPath,
   repoRoot,
 } from "./unit-test-contract.mjs";
 
@@ -30,4 +32,23 @@ test("inventario del universo no está vacío y no lista .test.ts", () => {
   assert.ok(universe.every((p) => !p.endsWith(".test.ts")));
   assert.ok(universe.every((p) => !p.endsWith(".test.mjs")));
   assert.ok(!universe.includes("src/data/images.gen.ts"));
+});
+
+test("isInCoverageUniverse rechaza rutas fuera de src/data y scripts", () => {
+  assert.equal(isInCoverageUniverse("src/lib/cn.ts"), false);
+  assert.equal(isInCoverageUniverse("scripts/readme.txt"), false);
+  assert.equal(isCoverageExcluded("scripts/foo.test.mjs"), true);
+});
+
+test("childTestEnv elimina NODE_TEST_CONTEXT", () => {
+  const env = childTestEnv({ NODE_TEST_CONTEXT: "child", KEEP: "1" });
+  assert.equal(env.NODE_TEST_CONTEXT, undefined);
+  assert.equal(env.KEEP, "1");
+});
+
+test("normalizeLcovPath acepta raíz sin barra final y rutas relativas", () => {
+  const root = repoRoot();
+  assert.equal(normalizeLcovPath(`${root}/src/data/logic.ts`), "src/data/logic.ts");
+  assert.equal(normalizeLcovPath(`${root}src/data/logic.ts`, root), "src/data/logic.ts");
+  assert.equal(normalizeLcovPath("src\\data\\logic.ts"), "src/data/logic.ts");
 });

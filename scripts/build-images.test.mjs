@@ -250,3 +250,28 @@ test("presupuesto 4 MB se registra sin ser gate bloqueante", async () => {
   assert.equal(typeof result.stats.withinBudget, "boolean");
   rmSync(root, { recursive: true, force: true });
 });
+
+test("force regenera aunque las variantes existan; modo local puede emitir AVIF", async () => {
+  const { root, sourceDir, catalogDir, genFile } = makeImageWorkspace();
+  await writeSizedPng(sourceDir, "sample.png", 520);
+  const first = await buildCatalogImages({
+    root,
+    sourceDir,
+    catalogDir,
+    genFile,
+    canonical: false,
+    logger: { log() {} },
+  });
+  assert.ok(first.stats.written > 0);
+  const forced = await buildCatalogImages({
+    root,
+    sourceDir,
+    catalogDir,
+    genFile,
+    force: true,
+    canonical: false,
+    logger: { log() {} },
+  });
+  assert.ok(forced.stats.written > 0);
+  rmSync(root, { recursive: true, force: true });
+});

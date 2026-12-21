@@ -1,11 +1,18 @@
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+
 import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
-import { buildCoverageNodeArgs, runCoverageGate, validateLcovArtifact } from "./coverage-gate.mjs";
+import {
+  aggregateLcovMetrics,
+  buildCoverageNodeArgs,
+  formatCoverageMetrics,
+  runCoverageGate,
+  validateLcovArtifact,
+} from "./coverage-gate.mjs";
 import { childTestEnv } from "./unit-test-contract.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -14,6 +21,70 @@ test("validateLcovArtifact rechaza informe ausente", () => {
   const r = validateLcovArtifact(join(tmpdir(), `lcov-missing-${Date.now()}.info`));
   assert.equal(r.ok, false);
   assert.match(r.reason, /no encontrado/);
+});
+
+test("validateLcovArtifact rechaza directorio o fichero de tamaño 0", () => {
+  const dir = mkdtempSync(join(tmpdir(), "lcov-dir-"));
+  try {
+    const r = validateLcovArtifact(dir);
+    assert.equal(r.ok, false);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("validateLcovArtifact rechaza texto sin SF:", () => {
+  const dir = mkdtempSync(join(tmpdir(), "lcov-nosf-"));
+  try {
+    const path = join(dir, "lcov.info");
+    writeFileSync(path, "TN:\nend_of_record\n");
+    const r = validateLcovArtifact(path);
+    assert.equal(r.ok, false);
+    assert.match(r.reason, /SF:/);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("aggregateLcovMetrics ignora ficheros fuera del universo y formatCoverageMetrics cubre n/a", () => {
+  const lcov = `SF:src/lib/cn.ts
+LF:10
+LH:10
+end_of_record
+SF:src/data/logic.ts
+LF:4
+LH:2
+BRF:2
+BRH:1
+FNF:2
+FNH:1
+end_of_record
+`;
+  const metrics = aggregateLcovMetrics(lcov);
+  assert.equal(metrics.files, 1);
+  assert.equal(metrics.linesFound, 4);
+  assert.equal(metrics.linesHit, 2);
+  const formatted = formatCoverageMetrics({
+    linesFound: 0,
+    linesHit: 0,
+    branchesFound: 0,
+    branchesHit: 0,
+    functionsFound: 0,
+    functionsHit: 0,
+    files: 0,
+  });
+  assert.equal(formatted.lines, "n/a");
+});
+
+test("runCoverageGate falla si no hay tests descubiertos", () => {
+  const dir = mkdtempSync(join(tmpdir(), "gate-empty-"));
+  try {
+    mkdirSync(join(dir, "scripts"), { recursive: true });
+    const { status } = runCoverageGate({ root: dir, lcovPath: join(dir, "coverage", "lcov.info") });
+    assert.equal(status, 2);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });
 
 test("validateLcovArtifact rechaza informe vacío", () => {

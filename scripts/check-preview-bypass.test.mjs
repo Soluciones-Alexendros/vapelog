@@ -55,6 +55,18 @@ test("CLI: escribe GITHUB_OUTPUT y sale 0 cuando hay secreto", async () => {
   assert.match(readFileSync(out, "utf8"), /^code=BYPASS_PRESENT$/m);
 });
 
+test("CLI: estado skipped emite warning y sale 0", async () => {
+  const { execFile } = await import("node:child_process");
+  const { promisify } = await import("node:util");
+  const run = promisify(execFile);
+  const env = { ...process.env };
+  delete env.VERCEL_AUTOMATION_BYPASS_SECRET;
+  delete env.VERCEL_PREVIEW_BYPASS_ENABLED;
+  delete env.PREVIEW_IS_FORK;
+  const { stdout } = await run(process.execPath, ["scripts/check-preview-bypass.mjs"], { env });
+  assert.match(stdout, /preview-e2e omitido/);
+});
+
 test("CLI: sale 1 con ::error cuando falta el secreto y es exigible", async () => {
   const { execFile } = await import("node:child_process");
   const { mkdtempSync } = await import("node:fs");

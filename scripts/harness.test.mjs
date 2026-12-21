@@ -1,6 +1,11 @@
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 import test from "node:test";
 import { exitCodeFor, runHarness } from "./harness.mjs";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 test("operator solo emite not_applicable", () => {
   const results = runHarness("operator");
@@ -28,4 +33,28 @@ test("perfil desconocido falla", () => {
   const results = runHarness("nope");
   assert.ok(results.some((r) => r.status === "failed"));
   assert.equal(exitCodeFor(results, "nope"), 1);
+});
+
+test("exitCodeFor: blocked en local no cambia el código; failed gana", () => {
+  assert.equal(exitCodeFor([{ id: "x", status: "blocked", cause: "x" }], "local"), 0);
+  assert.equal(
+    exitCodeFor(
+      [
+        { id: "x", status: "blocked", cause: "x" },
+        { id: "y", status: "failed", cause: "y" },
+      ],
+      "full",
+    ),
+    1,
+  );
+});
+
+test("CLI operator emite JSON y sale 0", () => {
+  const r = spawnSync(process.execPath, [join(ROOT, "scripts/harness.mjs"), "operator"], {
+    cwd: ROOT,
+    encoding: "utf8",
+  });
+  assert.equal(r.status, 0, r.stderr);
+  assert.match(r.stdout, /"profile":"operator"/);
+  assert.match(r.stdout, /"exit":0/);
 });

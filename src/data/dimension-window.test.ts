@@ -61,6 +61,26 @@ describe("evaluatePowerIntervalOverlap U2", () => {
     const r = evaluatePowerIntervalOverlap(5, null, 10, 20);
     assert.equal(r.verdict, "unknown");
   });
+
+  it("sin ventanas en ambos lados → unknown", () => {
+    const r = evaluatePowerIntervalOverlap(null, null, null, null);
+    assert.equal(r.verdict, "unknown");
+  });
+
+  it("coil por debajo del mínimo del dispositivo → mismatch", () => {
+    const r = evaluatePowerIntervalOverlap(40, 80, 10, 20);
+    assert.equal(r.verdict, "mismatch");
+  });
+
+  it("ventana contradictoria del dispositivo o de la coil → mismatch", () => {
+    assert.equal(evaluatePowerIntervalOverlap(80, 40, null, null).verdict, "mismatch");
+    assert.equal(evaluatePowerIntervalOverlap(null, null, 80, 20).verdict, "mismatch");
+  });
+
+  it("cuatro extremos sin solape interno → mismatch", () => {
+    const r = evaluatePowerIntervalOverlap(10, 20, 21, 30);
+    assert.equal(r.verdict, "mismatch");
+  });
 });
 
 describe("evaluateElectricalSubdimensions U2", () => {
@@ -75,5 +95,11 @@ describe("evaluateElectricalSubdimensions U2", () => {
   it("físico no aplica: sufficiency puede ser unknown sin fabricar match", () => {
     const subs = evaluateElectricalSubdimensions(0.8, null, null, null, null, null, null);
     assert.equal(subs.sufficiency.verdict, "unknown");
+  });
+
+  it("mismatch de ohmios arrastra sufficiency", () => {
+    const subs = evaluateElectricalSubdimensions(0.2, 0.5, 1.2, 5, 40, 10, 20);
+    assert.equal(subs.resistanceAdmission.verdict, "mismatch");
+    assert.equal(subs.sufficiency.verdict, "mismatch");
   });
 });

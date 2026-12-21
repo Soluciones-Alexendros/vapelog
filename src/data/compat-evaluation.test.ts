@@ -263,4 +263,88 @@ describe("evaluateCompatibility VAL-006", () => {
     assert.equal(legacy.kind, evaluation.legacyKind);
     assert.equal(legacy.kind, "no");
   });
+
+  it("exclusión de kit del L200 no afirma encaje nativo", () => {
+    const device = deviceBySlug("geekvape-aegis-legend-2");
+    const coil = coilBySlug("geekvape-z-0-15");
+    assert.ok(device && coil);
+    const result = evaluateCompatibility(device!, coil!);
+    assert.notEqual(result.legacyKind, "kit");
+    const legacy = toCompatResult(result);
+    assert.ok(legacy.reasons.length > 0);
+  });
+
+  it("cruce 510 sin plataforma compartida queda eléctrica o no", () => {
+    const device = syntheticDevice({
+      slug: "mod-510",
+      platformIds: [],
+      kitPlatformIds: [],
+      connector: "510",
+      powerMinW: 5,
+      powerMaxW: 80,
+      ohmMin: 0.1,
+      ohmMax: 3,
+      draws: ["DL"],
+    });
+    const coil = syntheticCoil({
+      slug: "coil-510",
+      platformIds: ["otra"],
+      connector: "510",
+      wattMin: 10,
+      wattMax: 20,
+      ohms: 0.4,
+      draws: ["MTL"],
+    });
+    const result = evaluateCompatibility(device, coil);
+    assert.equal(result.physical.status, "conditional");
+    assert.ok(["electrica", "no"].includes(result.legacyKind));
+    const operating = result.operating;
+    assert.equal(operating.status, "conditional");
+  });
+
+  it("sin caladas publicadas el régimen queda unknown", () => {
+    const device = syntheticDevice({
+      slug: "mod-nodraw",
+      platformIds: ["plat-a"],
+      connector: "propietario",
+      powerMinW: 5,
+      powerMaxW: 40,
+      ohmMin: 0.5,
+      ohmMax: 1.2,
+      draws: [],
+    });
+    const coil = syntheticCoil({
+      slug: "coil-nodraw",
+      platformIds: ["plat-a"],
+      connector: "propietario",
+      wattMin: 10,
+      wattMax: 20,
+      ohms: 0.8,
+      draws: [],
+    });
+    const result = evaluateCompatibility(device, coil);
+    assert.equal(result.operating.status, "unknown");
+  });
+
+  it("plataforma y conector distintos → físico mismatch y eléctrico no aplica", () => {
+    const device = syntheticDevice({
+      slug: "pod-prop",
+      platformIds: ["xros"],
+      connector: "propietario",
+      powerMinW: 5,
+      powerMaxW: 30,
+      ohmMin: null,
+      ohmMax: null,
+    });
+    const coil = syntheticCoil({
+      slug: "coil-otra",
+      platformIds: ["gtx"],
+      connector: "510",
+      ohms: 0.8,
+    });
+    const result = evaluateCompatibility(device, coil);
+    assert.equal(result.physical.status, "mismatch");
+    assert.equal(result.electrical.status, "not_applicable");
+    assert.equal(result.legacyKind, "no");
+  });
 });

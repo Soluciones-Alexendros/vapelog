@@ -121,4 +121,39 @@ describe("evidencia VAL-014", () => {
     assert.equal(evidenceIsVerified(row, registry), true);
     assert.equal(evidenceIsPublishable(row, registry), true);
   });
+
+  it("consultedAt vacío o nulo no es parseable", () => {
+    assert.equal(consultedAtIsParseable(null), false);
+    assert.equal(consultedAtIsParseable("   "), false);
+    assert.equal(consultedAtIsParseable("2026-10-17"), true);
+  });
+
+  it("unverified sin sourceId no es publicable; con registro exige id conocido", () => {
+    const bare = {
+      field: "tpd",
+      sourceId: "  ",
+      sourceKind: "archive" as const,
+      verification: "unverified" as const,
+      nature: "declared" as const,
+      consultedAt: null,
+      locator: null,
+    };
+    assert.equal(evidenceIsPublishable(bare), false);
+    const named = { ...bare, sourceId: "archive:tpd-legacy" };
+    assert.equal(evidenceIsPublishable(named), true);
+    assert.equal(evidenceIsPublishable(named, new Set(["otro"])), false);
+  });
+
+  it("stale y conflict siguen la misma regla de publicación cautelosa", () => {
+    const stale = {
+      field: "tpd",
+      sourceId: "archive:tpd-legacy",
+      sourceKind: "archive" as const,
+      verification: "stale" as const,
+      nature: "declared" as const,
+      consultedAt: "2020-01-01",
+      locator: "p.1",
+    };
+    assert.equal(evidenceIsPublishable(stale, LEGACY_SOURCES), true);
+  });
 });

@@ -3,8 +3,10 @@ import { describe, it } from "node:test";
 import { deviceBySlug } from "./catalog.ts";
 import {
   deriveTaxonLabels,
+  resolveTaxonId,
   sensoryFreshnessFromFlavorIds,
   splitActivationAndModes,
+  taxonAncestors,
   wireGeometryLabel,
 } from "./taxonomy.ts";
 
@@ -33,5 +35,21 @@ describe("taxonomías", () => {
   it("frescor no es la nota menta", () => {
     assert.equal(sensoryFreshnessFromFlavorIds(["menta"]), null);
     assert.equal(sensoryFreshnessFromFlavorIds(["menta.frio"]), true);
+    assert.equal(sensoryFreshnessFromFlavorIds(["menta.clasica"]), null);
+    assert.equal(sensoryFreshnessFromFlavorIds(["frutal.bayas"]), false);
+  });
+
+  it("resuelve alias y corta un taxón desconocido", () => {
+    assert.equal(resolveTaxonId("capsula.pod"), "capsula");
+    assert.equal(resolveTaxonId("pod"), "pod");
+    assert.deepEqual(taxonAncestors("taxon-inexistente"), []);
+  });
+
+  it("wireGeometryLabel cubre nulo, alambre, cuádruple y malla simple", () => {
+    assert.equal(wireGeometryLabel(null), null);
+    assert.equal(wireGeometryLabel("alambre"), "Alambre");
+    assert.equal(wireGeometryLabel("malla", 4), "Cuádruple malla");
+    assert.equal(wireGeometryLabel("malla", 2), "Doble malla");
+    assert.equal(wireGeometryLabel("malla"), "Malla");
   });
 });

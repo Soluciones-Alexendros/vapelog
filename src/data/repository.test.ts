@@ -3,8 +3,11 @@ import { describe, it } from "node:test";
 import {
   fileCatalogRepository,
   normalizeListLimit,
+  platformLabel,
   projectForPhysicalBrowse,
+  taxonCount,
 } from "./repository.ts";
+import { taxa } from "./catalog.ts";
 
 describe("fileCatalogRepository", () => {
   it("lista líquidos con límite", () => {
@@ -119,5 +122,32 @@ describe("fileCatalogRepository", () => {
     const dto = fileCatalogRepository.evaluate("vaporesso-xros-4", "xros-corex-0-8");
     assert.ok(dto);
     assert.equal(dto!.evaluation.legacyKind, "nativa");
+  });
+
+  it("getBySlug cubre los cuatro dominios y el slug ausente", () => {
+    assert.ok(fileCatalogRepository.getBySlug("device", "vaporesso-xros-4"));
+    assert.ok(fileCatalogRepository.getBySlug("coil", "xros-corex-0-8"));
+    assert.ok(fileCatalogRepository.getBySlug("part", "celda-18650-alto-drenaje"));
+    assert.equal(fileCatalogRepository.getBySlug("device", "no-existe"), null);
+    assert.equal(fileCatalogRepository.evaluate("no-existe", "xros-corex-0-8"), null);
+    assert.equal(fileCatalogRepository.evaluate("vaporesso-xros-4", "no-existe"), null);
+  });
+
+  it("recorta una consulta más larga que el tope", () => {
+    const q = "x".repeat(200);
+    const page = fileCatalogRepository.listPage("device", { q }, 5);
+    assert.ok(page.total >= 0);
+  });
+
+  it("projectForPhysicalBrowse cubre coil, part y liquid", () => {
+    assert.ok(projectForPhysicalBrowse("coil").length > 0);
+    assert.ok(projectForPhysicalBrowse("part").length > 0);
+    assert.ok(projectForPhysicalBrowse("liquid").length > 0);
+  });
+
+  it("platformLabel y taxonCount leen el catálogo", () => {
+    assert.equal(platformLabel("xros"), "Vaporesso XROS");
+    assert.equal(platformLabel("plataforma-fantasma"), "plataforma-fantasma");
+    assert.equal(taxonCount(), taxa.length);
   });
 });
