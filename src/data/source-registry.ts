@@ -2,7 +2,6 @@
  * Registro de fuentes derivado del catálogo publicado.
  * El id es estable a partir de la URL; no se inventan fechas de consulta.
  */
-import { createHash } from "node:crypto";
 import type { CatalogItem, Confidence, SourceRef } from "./types.ts";
 import type { SourceKind } from "./evidence.ts";
 
@@ -18,9 +17,15 @@ export interface CatalogSource {
 
 const CONSULTED = /consultado\s+(\d{4}-\d{2}-\d{2})/i;
 
+/** Hash estable e isomorfo (FNV-1a 64). Evita `node:crypto` en el bundle del navegador. */
 export function sourceIdFromUrl(url: string): string {
-  const digest = createHash("sha256").update(url.trim()).digest("hex").slice(0, 16);
-  return `src:${digest}`;
+  const text = url.trim();
+  let hash = 0xcbf29ce484222325n;
+  for (let i = 0; i < text.length; i++) {
+    hash ^= BigInt(text.charCodeAt(i));
+    hash = (hash * 0x100000001b3n) & 0xffffffffffffffffn;
+  }
+  return `src:${hash.toString(16).padStart(16, "0")}`;
 }
 
 export function consultedAtFromLabel(label: string): string | null {
